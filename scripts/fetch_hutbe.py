@@ -10,6 +10,7 @@ zamanlamalarını (`zamanlar`) üretir.
 
 import asyncio
 import datetime
+import hashlib
 import html
 import io
 import json
@@ -17,6 +18,7 @@ import re
 import subprocess
 import sys
 import time
+import unicodedata
 import urllib.parse
 from pathlib import Path
 
@@ -481,6 +483,10 @@ def is_salutation(line: str) -> bool:
     s = line.strip()
     if not s or len(s) > 55:
         return False
+    if not s[0].isupper():
+        return False
+    if any(ch in s for ch in (":", "“", "”", '"', "«", "»")):
+        return False
     if s.endswith("!") and len(s.split()) <= 6:
         return True
     salutation_keywords = (
@@ -488,6 +494,10 @@ def is_salutation(line: str) -> bool:
         "Müslümanlar", "Müminler", "Gençler", "Anneler", "Babalar"
     )
     return s.endswith("!") and any(k in s for k in salutation_keywords)
+
+
+def nfc(s: str) -> str:
+    return unicodedata.normalize("NFC", s) if s else ""
 
 
 def parse_hutbe_pdf(pdf_bytes: bytes, fallback_title: str, fallback_date: str) -> dict:
@@ -508,6 +518,8 @@ def parse_hutbe_pdf(pdf_bytes: bytes, fallback_title: str, fallback_date: str) -
         ln = re.sub(r"\s+", " ", raw_ln).strip()
         if not ln:
             continue
+        if not has_arabic(ln):
+            ln = nfc(ln)
         if ln.lower().startswith("tarih:"):
             m_date = re.search(r"(\d{1,2}\.\d{1,2}\.\d{4})", ln)
             if m_date:
@@ -578,7 +590,8 @@ def parse_hutbe_pdf(pdf_bytes: bytes, fallback_title: str, fallback_date: str) -
             current_para.append(ln)
     flush_para()
 
-    final_title = fallback_title.strip() if fallback_title.strip() else tr_title_case(title_from_pdf)
+    clean_fallback = nfc(fallback_title.strip())
+    final_title = clean_fallback if clean_fallback else tr_title_case(nfc(title_from_pdf))
     if not final_title:
         final_title = "Cuma Hutbesi"
 
@@ -598,14 +611,55 @@ def parse_hutbe_pdf(pdf_bytes: bytes, fallback_title: str, fallback_date: str) -
     }
 
 
+def _discover_from_turkish_table(limit: int = MAX_ARCHIVE) -> list[dict]:
+    """Diyanet'in 'Yayınlarımız | Hutbeler | Türkçe' tablosundan yedek keşif yapar."""
+    table_url = BASE_URL + "/kategoriler/yayinlarimiz/hutbeler/t%C3%BCrk%C3%A7e"
+    try:
+        table_html = fetch_text(table_url)
+    except Exception as e:
+        print(f"[WARN] Türkçe hutbeler tablosu okunamadı: {e}", file=sys.stderr)
+        return []
+
+    m = re.search(r'"Row"\s*:\s*(\[\s*\{.*?\}\s*\])', table_html, re.S)
+    if not m:
+        return []
+    try:
+        rows = json.loads(m.group(1))
+    except Exception:
+        return []
+
+    items = []
+    for row in rows[:limit]:
+        tarih = str(row.get("Tarih", "")).strip()
+        pdf_rel = str(row.get("PDF", "")).strip()
+        ses_rel = str(row.get("Ses", "")).strip()
+        title = nfc(str(row.get("Title", "")).strip())
+        row_id = str(row.get("ID", "")).strip()
+        if not pdf_rel or not tarih:
+            continue
+        _, iso = format_turkish_date(tarih)
+        items.append({
+            "id": f"tbl_{row_id}" if row_id else f"tbl_{iso}",
+            "url": table_url,
+            "date_hint": tarih,
+            "tarih_iso": iso,
+            "slug": "",
+            "direct_pdf_url": encode_url(pdf_rel if pdf_rel.startswith("http") else BASE_URL + pdf_rel),
+            "direct_pdf_title": title,
+            "direct_mp3_url": encode_url(ses_rel if ses_rel.startswith("http") else BASE_URL + ses_rel) if ses_rel else "",
+        })
+    return items
+
+
 def discover_hutbe_links(limit: int = MAX_ARCHIVE) -> list[dict]:
-    """Diyanet Din Hizmetleri ana sayfasından en güncel hutbe detay sayfalarını bulur."""
+    """Diyanet Din Hizmetleri ana sayfasından ve Türkçe Hutbeler tablosundan en güncel hutbeleri bulur."""
     home_html = html.unescape(fetch_text(BASE_URL + "/"))
     pattern = re.compile(
         r'href=["\']((?:https?://dinhizmetleri\.diyanet\.gov\.tr)?/Detay/(\d+)/([^"\']*hutbe[^"\']*))["\']',
         re.I,
     )
     seen_ids = set()
+    seen_iso_dates = set()
     items = []
     for match in pattern.finditer(home_html):
         href, detay_id, slug = match.group(1), match.group(2), match.group(3)
@@ -614,18 +668,34 @@ def discover_hutbe_links(limit: int = MAX_ARCHIVE) -> list[dict]:
         seen_ids.add(detay_id)
         full_url = href if href.startswith("http") else (BASE_URL + href)
         date_str = ""
+        iso_str = ""
         m_dt = re.match(r"(\d{2})(\d{2})(\d{4})-", slug)
         if m_dt:
             date_str = f"{m_dt.group(1)}.{m_dt.group(2)}.{m_dt.group(3)}"
+            _, iso_str = format_turkish_date(date_str)
+            if iso_str:
+                seen_iso_dates.add(iso_str)
         items.append({
             "id": detay_id,
             "url": full_url,
             "date_hint": date_str,
+            "tarih_iso": iso_str,
             "slug": slug,
         })
         if len(items) >= limit:
             break
-    return items
+
+    # Tabloda olup ana sayfada henüz görünmeyen yeni hutbe varsa en başa ekle
+    table_items = _discover_from_turkish_table(limit=3)
+    for t_item in table_items:
+        t_iso = t_item.get("tarih_iso") or ""
+        if t_iso and t_iso not in seen_iso_dates:
+            print(f"[INFO] Ana sayfada henüz olmayan yeni hutbe tablodan bulundu: {t_item['date_hint']} — {t_item['direct_pdf_title']}")
+            seen_iso_dates.add(t_iso)
+            items.insert(0, t_item)
+
+    items.sort(key=lambda x: (x.get("tarih_iso") or "", int(x["id"]) if str(x.get("id", "")).isdigit() else 0), reverse=True)
+    return items[:limit]
 
 
 def extract_attachments(detail_html: str) -> tuple[str, str, str]:
@@ -641,7 +711,7 @@ def extract_attachments(detail_html: str) -> tuple[str, str, str]:
     mp3_url = ""
 
     for href, inner in anchors:
-        label = re.sub(r"<[^>]+>", "", inner).strip()
+        label = nfc(re.sub(r"<[^>]+>", "", inner).strip())
         lower_href = href.lower()
         if lower_href.endswith(".mp3") and not mp3_url:
             mp3_url = encode_url(BASE_URL + href)
@@ -859,40 +929,74 @@ async def main() -> int:
     results: list[dict] = []
     keep_audio_files: set[str] = set()
 
-    for entry in discovered:
+    for idx_entry, entry in enumerate(discovered):
         hid = str(entry["id"])
-        audio_filename = f"hutbe_{hid}_v{AUDIO_VERSION}.mp3"
-        audio_path = AUDIO_DIR / audio_filename
-        ai_audio_url = f"{RAW_BASE_URL}/audio/{audio_filename}"
-
         cached = existing_by_id.get(hid)
+
+        # Eski kayıtlı ses dosyası adını bul (varsa)
+        cached_audio_name = Path(cached.get("ai_ses_url", "")).name if cached else ""
+        cached_audio_path = (AUDIO_DIR / cached_audio_name) if cached_audio_name else (AUDIO_DIR / f"hutbe_{hid}_v{AUDIO_VERSION}.mp3")
+        is_latest = (idx_entry == 0)
+
+        # Arşiv hutbeleri (ilk sıradaki hariç) değişmediyse doğrudan önbellekten kullan
         if (
-            cached
+            not is_latest
+            and cached
             and cached.get("bloklar")
             and cached.get("zamanlar")
             and cached.get("ses_versiyon") == AUDIO_VERSION
-            and audio_path.exists()
-            and audio_path.stat().st_size > 10_000
+            and cached_audio_path.exists()
+            and cached_audio_path.stat().st_size > 10_000
         ):
-            cached["ai_ses_url"] = ai_audio_url
             results.append(cached)
-            keep_audio_files.add(audio_filename)
+            keep_audio_files.add(cached_audio_path.name)
             print(f"[SKIP] Zaten güncel (v{AUDIO_VERSION}): #{hid} — {cached.get('baslik')}")
             continue
 
-        print(f"[FETCH] Hutbe işleniyor (v{AUDIO_VERSION}): #{hid} ({entry['date_hint']})")
+        print(f"[FETCH] Hutbe kontrol ediliyor (v{AUDIO_VERSION}): #{hid} ({entry['date_hint']})")
         try:
-            detail_html = fetch_text(entry["url"])
-            pdf_url, pdf_title, diyanet_mp3_url = extract_attachments(detail_html)
+            if entry.get("direct_pdf_url"):
+                pdf_url = entry["direct_pdf_url"]
+                pdf_title = entry.get("direct_pdf_title", "")
+                diyanet_mp3_url = entry.get("direct_mp3_url", "")
+            else:
+                detail_html = fetch_text(entry["url"])
+                pdf_url, pdf_title, diyanet_mp3_url = extract_attachments(detail_html)
+
             if not pdf_url:
                 print(f"[WARN] #{hid} için Türkçe PDF bulunamadı, atlanıyor.", file=sys.stderr)
                 continue
 
             pdf_bytes = fetch_bytes(pdf_url)
+            pdf_hash = hashlib.sha256(pdf_bytes).hexdigest()[:10]
             parsed = parse_hutbe_pdf(pdf_bytes, pdf_title, entry["date_hint"])
             if not parsed["bloklar"]:
                 print(f"[WARN] #{hid} PDF metni boş çıktı, atlanıyor.", file=sys.stderr)
                 continue
+
+            # En güncel hutbe için PDF metni birebir aynıysa sesi tekrar üretme;
+            # Diyanet PDF'i revize ettiyse metin + AI ses birlikte yenilenir!
+            if (
+                cached
+                and cached.get("bloklar") == parsed["bloklar"]
+                and cached.get("arapca_giris") == parsed["arapca_giris"]
+                and cached.get("baslik") == parsed["baslik"]
+                and cached.get("zamanlar")
+                and cached.get("ses_versiyon") == AUDIO_VERSION
+                and cached_audio_path.exists()
+                and cached_audio_path.stat().st_size > 10_000
+            ):
+                cached["pdf_hash"] = pdf_hash
+                if diyanet_mp3_url:
+                    cached["diyanet_ses_url"] = diyanet_mp3_url
+                results.append(cached)
+                keep_audio_files.add(cached_audio_path.name)
+                print(f"[SKIP] En güncel hutbe değişmedi (v{AUDIO_VERSION}): #{hid} — {cached.get('baslik')}")
+                continue
+
+            audio_filename = f"hutbe_{hid}_v{AUDIO_VERSION}_{pdf_hash}.mp3"
+            audio_path = AUDIO_DIR / audio_filename
+            ai_audio_url = f"{RAW_BASE_URL}/audio/{audio_filename}"
 
             ai_ok, zamanlar = await generate_ai_audio_with_timings(
                 parsed["baslik"],
@@ -917,6 +1021,7 @@ async def main() -> int:
                 "diyanet_ses_url": diyanet_mp3_url,
                 "kaynak_url": encode_url(entry["url"]),
                 "ses_versiyon": AUDIO_VERSION,
+                "pdf_hash": pdf_hash,
             }
             results.append(item_obj)
             if ai_ok:
@@ -926,15 +1031,17 @@ async def main() -> int:
             print(f"[WARN] #{hid} işlenirken hata: {e}", file=sys.stderr)
             if cached:
                 results.append(cached)
-                old_url_name = Path(cached.get("ai_ses_url", "")).name
-                if old_url_name and (AUDIO_DIR / old_url_name).exists():
-                    keep_audio_files.add(old_url_name)
+                if cached_audio_path.exists():
+                    keep_audio_files.add(cached_audio_path.name)
 
     if not results:
         print("[WARN] Hiç geçerli hutbe elde edilemedi, mevcut dosya korunuyor.", file=sys.stderr)
         return 0 if existing_by_id else 1
 
-    results.sort(key=lambda x: (x.get("tarih_iso") or "", int(x.get("id") or 0)), reverse=True)
+    results.sort(
+        key=lambda x: (x.get("tarih_iso") or "", int(x["id"]) if str(x.get("id", "")).isdigit() else 0),
+        reverse=True,
+    )
 
     # Eski sürüm ve arşiv dışı ses dosyalarını temizle
     for f in AUDIO_DIR.glob("hutbe_*.mp3"):

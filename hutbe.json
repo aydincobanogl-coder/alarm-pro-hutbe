@@ -1,15 +1,15 @@
 {
-  "guncelleme_zamani": "2026-11-27T10:04:53Z",
+  "guncelleme_zamani": "2026-12-03T14:55:18Z",
   "kaynak": "T.C. Diyanet İşleri Başkanlığı · Din Hizmetleri Genel Müdürlüğü",
   "ses_motoru": "TR:tr-TR-AhmetNeural + AR:ar-SA-HamedNeural + WordBoundary Sync (v3)",
   "guncel": {
-    "id": "1353",
-    "tarih": "27.11.2026",
-    "tarih_uzun": "27 Kasım 2026 Cuma",
-    "tarih_iso": "2026-11-27",
-    "baslik": "Yetim",
-    "okuma_suresi": "3 dk okuma",
-    "arapca_giris": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\n...وَيَسْأَلُونَكَ عَنِ الْيَتَامٰىۜ قُلْ إِصْلَاحٌ لَهُمْ خَيْرٌۜ ...\nوَقَالَ رَسُولُ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ :\nمَنْ قَبَضَ يَتِيمًا بَيْنَ الْمُسْلِمِينَ إِلَى طَعَامِهِ وَشَرَابِهِ\nأَدْخَلَهُ اللّٰهُ الْجَنَّةَ الْبَتَّةَ ...",
+    "id": "1357",
+    "tarih": "04.12.2026",
+    "tarih_uzun": "4 Aralık 2026 Cuma",
+    "tarih_iso": "2026-12-04",
+    "baslik": "Üç Aylar",
+    "okuma_suresi": "2 dk okuma",
+    "arapca_giris": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nاَلَمْ يَأْنِ لِلَّذِينَ اٰمَنُوا اَنْ تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللّٰهِ وَمَا نَزَلَ\nمِنَ الْحَقِّ ...\nوَقَالَ رَسُولُ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ :\nاَللٰهُمَ إِنِي أَسْأَلُكَ فِعْلَ الْخَيْرَاتِ، وَتَرْكَ الْمُنْكَ رَاتِ ...",
     "bloklar": [
       {
         "tip": "hitap",
@@ -17,7 +17,7 @@
       },
       {
         "tip": "paragraf",
-        "metin": "Her çocuk, anne ve babasının sevgisiyle büyümeyi arzular. Ancak bazı çocuklar var ki daha hayatın baharındayken öksüz ve yetim kalır, anne ve baba hasretiyle tanışır. Bu yavrularımızın kimisi, vatan ve mukaddesat uğruna canlarını feda eden aziz şehitlerimizin bizlere bıraktığı birer emanettir. Kimisi, hastalık veya kaza sebebiyle ailesinden mahrum kalmış bir candır. Kimisi de Gazze’de, Doğu Türkistan’da ya da dünyanın farklı coğrafyalarında yaşanan zulüm ve savaşların mağduru masum çocuklardır."
+        "metin": "Günler, haftalar, aylar derken yeni bir rahmet mevsimi daha yaklaştı. Önümüzdeki perşembe günü Recep ayına kavuşacak, akşamında Regaib Kandili’ni idrak edeceğiz. Böylelikle üç ayların manevi iklimine girecek, Ramazan-ı Şerif’e uzanan bir mağfiret yolculuğuna çıkacağız inşallah."
       },
       {
         "tip": "hitap",
@@ -25,309 +25,642 @@
       },
       {
         "tip": "paragraf",
-        "metin": "Her yetim; hayatın her anında kendisine uzanacak bir şefkat eline, hâlini anlayacak samimi bir gönüle ve geleceğe ümitle bakmasını sağlayacak bir rehberliğe ihtiyaç duyar. “…Sana yetimler hakkında soruyorlar. De ki: Onların durumlarını iyileştirmek hayırlı bir iştir...” [1] ayet-i kerimesiyle bu hususta toplumun her bir ferdine sorumluluğun düştüğü ne güzel ifade edilmiştir. Dolayısıyla anne veya babanın yokluğuyla açılan şefkat boşluğu, toplumun merhametiyle doldurulmalıdır."
+        "metin": "Üç aylar, kulluğumuzu bize yeniden hatırlatmak için gelir. Dünya meşgalesiyle yorgun düşen ruhlarımızın ferahlık bulması; namazlarımızla yeniden dirilmemiz, oruçlarımızla sabrın tadına varmamız için gelir. Üç aylar; tilavet ettiğimiz Kur’an-ı Kerim’le gönlümüze inşirah, verdiğimiz sadakalarla kazançlarımıza bereket katmak için gelir. Ailemizde mutluluğu, sosyal hayatımızda birlik ve dirliği daha da güçlü kılmamız için gelir. Ve üç aylar bize, gaflet uykusundan uyandırmak ve cennete giden yolları göstermek için gelir. Cenâb-ı Hak bu hususta bizlere şöyle seslenir: “Ey iman edenler! İçtenlikle Allah’a tövbe edin. Umulur ki Rabbiniz kötülüklerinizi örter ve sizi altından ırmaklar akan cennetlerine koyar...” [1]"
       },
       {
         "tip": "hitap",
-        "metin": "Kardeşlerim!"
+        "metin": "Değerli Müslümanlar!"
       },
       {
         "tip": "paragraf",
-        "metin": "Yüce dinimiz İslam, yetimlerle ilgili bizlere şunları öğretmiştir: Bir yetimin ihtiyacını gözeten, onun elinden tutan kişi, rahmet kapılarını aralar. Bir yetime yuvasını açan, onu bağrına basan ve sofrasına ortak eden kişinin hanesi bereketlenir. Bir yetimin bakım ve himayesini yüklenen, eğitimine destek veren, sevincini ve hüznünü paylaşan, Peygamber Efendimiz (s.a.s) ile cennette yan yana olur. [2]"
+        "metin": "Üç aylar; aynı zamanda dilimizi yalandan, gözümüzü haramdan, elimizi kötülükten, kalbimizi kin ve nefretin pasından temizlemek için gelir. Nefsimize yenilip, öfkemize kapılıp kırdığımız gönülleri tamir etmek, aramızdaki küskünlükleri sonlandırmak için gelir. Zararlı alışkanlıkların esaretinden kurtulmak, iyiliğe kapı aralamak için gelir. Yüce Rabbimizin, “İman edenlerin Allah’ı zikretmekten ve vahyedilen haktan dolayı kalplerinin saygıyla ürpermesinin zamanı gelmedi mi?...” [2] uyarısı doğrultusunda, bu günleri, manevi dirilişimizin miladı kılmamız için gelir."
       },
       {
         "tip": "hitap",
-        "metin": "Aziz Kardeşlerim!"
+        "metin": "Aziz Müslümanlar!"
       },
       {
         "tip": "paragraf",
-        "metin": "Yüce Kitabımız ve Sevgili Peygamberimiz (s.a.s)’in yetim hukukuyla ilgili ikazları yolumuza ışık tutmaktadır: Yetimin hakkını yemek, insanı helake sürükleyen büyük günahlardandır. [3] Yetimin malına göz dikmek nâr-ı cahîmdir. [4] Yetimin hor görüldüğü, kalbinin kırıldığı ve kötü muameleye maruz kaldığı bir hane, en hayırsız hanedir. [5]"
+        "metin": "Üç aylar bu sene olduğu gibi seneye de yeniden gelecek. Peki, biz o manevi bahara tekrar erişebilecek miyiz? Büyüklerimiz yine başucumuzda olacak mı? Eşimiz, evlatlarımız ve sevdiklerimizle aynı sofrada yeniden buluşabilecek miyiz? Bunu hiçbirimiz bilmiyoruz. Ama kesin olan bir şey vardır ki, o da hayatta eriştiğimiz her günün değerli olduğudur."
       },
       {
         "tip": "hitap",
-        "metin": "Değerli Müminler!"
+        "metin": "Öyleyse Kıymetli Kardeşlerim!"
       },
       {
         "tip": "paragraf",
-        "metin": "Yetimlerle ilgili sorumluluklarımızı hatırlatan şu inceliği sizlerle paylaşmak isterim. Sedef içinde tek başına büyüyen, benzeri zor bulunan inci tanesine, kültürümüzde “dürr-i yetîm” denmiştir. İnci, sedefin koruyuculuğunda büyür; sedef, onu kat kat sararak zamanla paha biçilmez bir cevhere dönüştürür. Bugün bize düşen, her biri birer inci olan yetimlerimizin sedefi olmaktır. Allah Resûlü (s.a.s)’in, “Müslümanlar arasında kim bir yetimi, yiyecek ve içeceğini üstlenecek şekilde himaye ederse Allah onu mutlaka cennete koyar…” [6] müjdesine nail olmak için gayret göstermektir. Yetimlerin yaralarını şefkatle sarmak, onlara güvenli bir aile ortamı hazırlamaktır. İşte o zaman sadece yetimlerin değil her birimizin yüzü gülecek, dünyamız mamur, ahiretimiz mesrur olacaktır."
-      },
-      {
-        "tip": "hitap",
-        "metin": "Kıymetli Müslümanlar!"
-      },
-      {
-        "tip": "paragraf",
-        "metin": "Bu ay içerisinde Malatya ve Eskişehir’de elim kazalar sonucunda şehadet şerbetini içen Mehmetçiklerimize ve tüm şehitlerimize Cenâb-ı Hak’tan rahmet, kederli ailelerine ve yakınlarına sabr-ı cemil diliyoruz. Aziz milletimizin başı sağ olsun."
+        "metin": "Rabbimize olan ahdimize sadık kalalım, ibadet ve güzel ahlakla bezenmiş bir ömür sürmenin gayretinde olalım. Dilimize doğruluğu, kalbimize merhameti, hayatımıza iyiliği hâkim kılalım. Ailemize daha fazla vakit ayıralım, evlatlarımızı milli ve manevi değerlerimizle buluşturmak için çabalayalım. Büyüklerimizin hâlini hatırını soralım, akrabalık bağlarımızı canlı tutalım, komşularımızın gönlünü alalım. Bu mübarek mevsimde ellerimizi; ailemiz, aziz milletimiz, ümmet-i Muhammed ve bütün insanlık için duaya açalım. Bu vesileyle şimdiden üç aylarımızı ve Regaib Kandilimizi tebrik ediyor; hutbemizi, Peygamber Efendimiz (s.a.s)’in şu duasıyla bitiriyoruz: “Allah’ım! Senden hayırlı işler yapmayı, kötülükleri terk etmeyi diliyorum...” [3]"
       }
     ],
     "dipnotlar": [
-      "1. Bakara, 2/220.",
-      "2. Buhârî, Talâk, 25.",
-      "3. Müslim, Îmân, 145.",
-      "4. Nisâ, 4/10.",
-      "5. İbn Mâce, Edeb, 6.",
-      "6. Tirmizî, Birr, 14."
+      "1. Tahrîm, 66/8.",
+      "2. Hadîd, 57/16.",
+      "3. Tirmizî, Tefsîru’l-Kur’ân, 39; İbn Hanbel, V, 243."
     ],
     "zamanlar": [
       {
         "hedef": -1,
         "b": 0,
         "s": 37,
-        "t0": 7716,
-        "t1": 10114
+        "t0": 7620,
+        "t1": 10018
       },
       {
         "hedef": -1,
         "b": 38,
-        "s": 108,
-        "t0": 11724,
-        "t1": 15488
+        "s": 145,
+        "t0": 11628,
+        "t1": 17456
       },
       {
         "hedef": -1,
-        "b": 109,
-        "s": 168,
-        "t0": 17172,
-        "t1": 20834
+        "b": 146,
+        "s": 205,
+        "t0": 19140,
+        "t1": 22802
       },
       {
         "hedef": -1,
-        "b": 169,
-        "s": 284,
-        "t0": 22260,
-        "t1": 28568
+        "b": 206,
+        "s": 282,
+        "t0": 24228,
+        "t1": 28486
       },
       {
         "hedef": 0,
         "b": 0,
         "s": 21,
-        "t0": 30318,
-        "t1": 31884
+        "t0": 30222,
+        "t1": 31788
       },
       {
         "hedef": 1,
         "b": 0,
-        "s": 57,
-        "t0": 33414,
-        "t1": 37230
+        "s": 69,
+        "t0": 33318,
+        "t1": 38081
       },
       {
         "hedef": 1,
-        "b": 58,
-        "s": 166,
-        "t0": 38430,
-        "t1": 45351
+        "b": 70,
+        "s": 161,
+        "t0": 39321,
+        "t1": 45097
       },
       {
         "hedef": 1,
-        "b": 167,
-        "s": 294,
-        "t0": 46588,
-        "t1": 54404
-      },
-      {
-        "hedef": 1,
-        "b": 295,
-        "s": 368,
-        "t0": 55627,
-        "t1": 60561
-      },
-      {
-        "hedef": 1,
-        "b": 369,
-        "s": 499,
-        "t0": 61785,
-        "t1": 69706
+        "b": 162,
+        "s": 278,
+        "t0": 46281,
+        "t1": 53544
       },
       {
         "hedef": 2,
         "b": 0,
         "s": 14,
-        "t0": 71382,
-        "t1": 72579
+        "t0": 55134,
+        "t1": 56331
       },
       {
         "hedef": 3,
         "b": 0,
-        "s": 171,
-        "t0": 74094,
-        "t1": 84831
+        "s": 58,
+        "t0": 57846,
+        "t1": 61517
       },
       {
         "hedef": 3,
-        "b": 172,
-        "s": 208,
-        "t0": 86070,
-        "t1": 88202
+        "b": 59,
+        "s": 205,
+        "t0": 62730,
+        "t1": 71967
       },
       {
         "hedef": 3,
-        "b": 209,
-        "s": 274,
-        "t0": 89399,
-        "t1": 92873
+        "b": 206,
+        "s": 335,
+        "t0": 73191,
+        "t1": 80915
       },
       {
         "hedef": 3,
-        "b": 275,
-        "s": 377,
-        "t0": 93070,
-        "t1": 99255
+        "b": 336,
+        "s": 428,
+        "t0": 82151,
+        "t1": 87941
       },
       {
         "hedef": 3,
-        "b": 378,
-        "s": 480,
-        "t0": 100452,
-        "t1": 106899
+        "b": 429,
+        "s": 522,
+        "t0": 89165,
+        "t1": 95178
+      },
+      {
+        "hedef": 3,
+        "b": 523,
+        "s": 587,
+        "t0": 96401,
+        "t1": 100915
+      },
+      {
+        "hedef": 3,
+        "b": 588,
+        "s": 618,
+        "t0": 102099,
+        "t1": 104178
+      },
+      {
+        "hedef": 3,
+        "b": 619,
+        "s": 717,
+        "t0": 105362,
+        "t1": 111033
       },
       {
         "hedef": 4,
         "b": 0,
-        "s": 12,
-        "t0": 108606,
-        "t1": 109527
+        "s": 20,
+        "t0": 112710,
+        "t1": 114210
       },
       {
         "hedef": 5,
         "b": 0,
-        "s": 149,
-        "t0": 111006,
-        "t1": 120585
+        "s": 138,
+        "t0": 115758,
+        "t1": 124863
       },
       {
         "hedef": 5,
-        "b": 150,
-        "s": 246,
-        "t0": 121798,
-        "t1": 127996
+        "b": 139,
+        "s": 258,
+        "t0": 126090,
+        "t1": 133550
       },
       {
         "hedef": 5,
-        "b": 247,
-        "s": 403,
-        "t0": 129232,
-        "t1": 140246
+        "b": 259,
+        "s": 339,
+        "t0": 134787,
+        "t1": 139958
+      },
+      {
+        "hedef": 5,
+        "b": 340,
+        "s": 482,
+        "t0": 141182,
+        "t1": 149353
+      },
+      {
+        "hedef": 5,
+        "b": 483,
+        "s": 566,
+        "t0": 149563,
+        "t1": 154892
       },
       {
         "hedef": 6,
         "b": 0,
         "s": 17,
-        "t0": 141942,
-        "t1": 143297
+        "t0": 156582,
+        "t1": 158003
       },
       {
         "hedef": 7,
         "b": 0,
-        "s": 183,
-        "t0": 144798,
-        "t1": 157272
+        "s": 55,
+        "t0": 159534,
+        "t1": 162929
       },
       {
         "hedef": 7,
-        "b": 184,
-        "s": 229,
-        "t0": 158538,
-        "t1": 161169
+        "b": 56,
+        "s": 108,
+        "t0": 164155,
+        "t1": 167550
       },
       {
         "hedef": 7,
-        "b": 230,
-        "s": 338,
-        "t0": 162406,
-        "t1": 168972
+        "b": 109,
+        "s": 149,
+        "t0": 168695,
+        "t1": 171208
+      },
+      {
+        "hedef": 7,
+        "b": 150,
+        "s": 231,
+        "t0": 172432,
+        "t1": 177892
+      },
+      {
+        "hedef": 7,
+        "b": 232,
+        "s": 259,
+        "t0": 179050,
+        "t1": 181010
+      },
+      {
+        "hedef": 7,
+        "b": 260,
+        "s": 347,
+        "t0": 182103,
+        "t1": 187405
       },
       {
         "hedef": 8,
         "b": 0,
-        "s": 17,
-        "t0": 170670,
-        "t1": 171933
+        "s": 29,
+        "t0": 189102,
+        "t1": 191247
       },
       {
         "hedef": 9,
         "b": 0,
-        "s": 87,
-        "t0": 173430,
-        "t1": 178746
+        "s": 108,
+        "t0": 192774,
+        "t1": 199656
       },
       {
         "hedef": 9,
-        "b": 88,
-        "s": 194,
-        "t0": 179906,
-        "t1": 186762
+        "b": 109,
+        "s": 183,
+        "t0": 200869,
+        "t1": 205974
       },
       {
         "hedef": 9,
-        "b": 195,
-        "s": 304,
-        "t0": 187972,
-        "t1": 194683
+        "b": 184,
+        "s": 294,
+        "t0": 207158,
+        "t1": 213829
       },
       {
         "hedef": 9,
-        "b": 305,
-        "s": 379,
-        "t0": 195920,
-        "t1": 200683
+        "b": 295,
+        "s": 402,
+        "t0": 215027,
+        "t1": 221487
       },
       {
         "hedef": 9,
-        "b": 380,
-        "s": 534,
-        "t0": 201920,
-        "t1": 213064
+        "b": 403,
+        "s": 514,
+        "t0": 222672,
+        "t1": 230474
       },
       {
         "hedef": 9,
-        "b": 535,
-        "s": 581,
-        "t0": 213301,
-        "t1": 216222
+        "b": 515,
+        "s": 665,
+        "t0": 231658,
+        "t1": 242843
       },
       {
         "hedef": 9,
-        "b": 582,
-        "s": 666,
-        "t0": 217459,
-        "t1": 222749
-      },
-      {
-        "hedef": 9,
-        "b": 667,
-        "s": 776,
-        "t0": 223985,
-        "t1": 231275
-      },
-      {
-        "hedef": 10,
-        "b": 0,
-        "s": 21,
-        "t0": 232974,
-        "t1": 234448
-      },
-      {
-        "hedef": 11,
-        "b": 0,
-        "s": 207,
-        "t0": 235998,
-        "t1": 248788
-      },
-      {
-        "hedef": 11,
-        "b": 208,
-        "s": 241,
-        "t0": 249896,
-        "t1": 252251
+        "b": 666,
+        "s": 737,
+        "t0": 244040,
+        "t1": 248264
       }
     ],
-    "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1353_v3.mp3",
-    "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(Yetim).mp3",
-    "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1353/27112026-cuma-hutbesi-yetim-(sesli-hutbe-t%C3%BCrk%C3%A7e-arap%C3%A7a-ingilizce)",
-    "ses_versiyon": 3
+    "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1357_v3_8baf7bc32c.mp3",
+    "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(U%CC%88c%CC%A7%20Aylar).mp3",
+    "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1357/04122026-cuma-hutbesi-u%CC%88c%CC%A7-aylar-(sesli-hutbe-t%C3%BCrk%C3%A7e-ingilizce-arap%C3%A7a)",
+    "ses_versiyon": 3,
+    "pdf_hash": "8baf7bc32c"
   },
   "hutbeler": [
+    {
+      "id": "1357",
+      "tarih": "04.12.2026",
+      "tarih_uzun": "4 Aralık 2026 Cuma",
+      "tarih_iso": "2026-12-04",
+      "baslik": "Üç Aylar",
+      "okuma_suresi": "2 dk okuma",
+      "arapca_giris": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nاَلَمْ يَأْنِ لِلَّذِينَ اٰمَنُوا اَنْ تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللّٰهِ وَمَا نَزَلَ\nمِنَ الْحَقِّ ...\nوَقَالَ رَسُولُ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ :\nاَللٰهُمَ إِنِي أَسْأَلُكَ فِعْلَ الْخَيْرَاتِ، وَتَرْكَ الْمُنْكَ رَاتِ ...",
+      "bloklar": [
+        {
+          "tip": "hitap",
+          "metin": "Muhterem Müslümanlar!"
+        },
+        {
+          "tip": "paragraf",
+          "metin": "Günler, haftalar, aylar derken yeni bir rahmet mevsimi daha yaklaştı. Önümüzdeki perşembe günü Recep ayına kavuşacak, akşamında Regaib Kandili’ni idrak edeceğiz. Böylelikle üç ayların manevi iklimine girecek, Ramazan-ı Şerif’e uzanan bir mağfiret yolculuğuna çıkacağız inşallah."
+        },
+        {
+          "tip": "hitap",
+          "metin": "Aziz Müminler!"
+        },
+        {
+          "tip": "paragraf",
+          "metin": "Üç aylar, kulluğumuzu bize yeniden hatırlatmak için gelir. Dünya meşgalesiyle yorgun düşen ruhlarımızın ferahlık bulması; namazlarımızla yeniden dirilmemiz, oruçlarımızla sabrın tadına varmamız için gelir. Üç aylar; tilavet ettiğimiz Kur’an-ı Kerim’le gönlümüze inşirah, verdiğimiz sadakalarla kazançlarımıza bereket katmak için gelir. Ailemizde mutluluğu, sosyal hayatımızda birlik ve dirliği daha da güçlü kılmamız için gelir. Ve üç aylar bize, gaflet uykusundan uyandırmak ve cennete giden yolları göstermek için gelir. Cenâb-ı Hak bu hususta bizlere şöyle seslenir: “Ey iman edenler! İçtenlikle Allah’a tövbe edin. Umulur ki Rabbiniz kötülüklerinizi örter ve sizi altından ırmaklar akan cennetlerine koyar...” [1]"
+        },
+        {
+          "tip": "hitap",
+          "metin": "Değerli Müslümanlar!"
+        },
+        {
+          "tip": "paragraf",
+          "metin": "Üç aylar; aynı zamanda dilimizi yalandan, gözümüzü haramdan, elimizi kötülükten, kalbimizi kin ve nefretin pasından temizlemek için gelir. Nefsimize yenilip, öfkemize kapılıp kırdığımız gönülleri tamir etmek, aramızdaki küskünlükleri sonlandırmak için gelir. Zararlı alışkanlıkların esaretinden kurtulmak, iyiliğe kapı aralamak için gelir. Yüce Rabbimizin, “İman edenlerin Allah’ı zikretmekten ve vahyedilen haktan dolayı kalplerinin saygıyla ürpermesinin zamanı gelmedi mi?...” [2] uyarısı doğrultusunda, bu günleri, manevi dirilişimizin miladı kılmamız için gelir."
+        },
+        {
+          "tip": "hitap",
+          "metin": "Aziz Müslümanlar!"
+        },
+        {
+          "tip": "paragraf",
+          "metin": "Üç aylar bu sene olduğu gibi seneye de yeniden gelecek. Peki, biz o manevi bahara tekrar erişebilecek miyiz? Büyüklerimiz yine başucumuzda olacak mı? Eşimiz, evlatlarımız ve sevdiklerimizle aynı sofrada yeniden buluşabilecek miyiz? Bunu hiçbirimiz bilmiyoruz. Ama kesin olan bir şey vardır ki, o da hayatta eriştiğimiz her günün değerli olduğudur."
+        },
+        {
+          "tip": "hitap",
+          "metin": "Öyleyse Kıymetli Kardeşlerim!"
+        },
+        {
+          "tip": "paragraf",
+          "metin": "Rabbimize olan ahdimize sadık kalalım, ibadet ve güzel ahlakla bezenmiş bir ömür sürmenin gayretinde olalım. Dilimize doğruluğu, kalbimize merhameti, hayatımıza iyiliği hâkim kılalım. Ailemize daha fazla vakit ayıralım, evlatlarımızı milli ve manevi değerlerimizle buluşturmak için çabalayalım. Büyüklerimizin hâlini hatırını soralım, akrabalık bağlarımızı canlı tutalım, komşularımızın gönlünü alalım. Bu mübarek mevsimde ellerimizi; ailemiz, aziz milletimiz, ümmet-i Muhammed ve bütün insanlık için duaya açalım. Bu vesileyle şimdiden üç aylarımızı ve Regaib Kandilimizi tebrik ediyor; hutbemizi, Peygamber Efendimiz (s.a.s)’in şu duasıyla bitiriyoruz: “Allah’ım! Senden hayırlı işler yapmayı, kötülükleri terk etmeyi diliyorum...” [3]"
+        }
+      ],
+      "dipnotlar": [
+        "1. Tahrîm, 66/8.",
+        "2. Hadîd, 57/16.",
+        "3. Tirmizî, Tefsîru’l-Kur’ân, 39; İbn Hanbel, V, 243."
+      ],
+      "zamanlar": [
+        {
+          "hedef": -1,
+          "b": 0,
+          "s": 37,
+          "t0": 7620,
+          "t1": 10018
+        },
+        {
+          "hedef": -1,
+          "b": 38,
+          "s": 145,
+          "t0": 11628,
+          "t1": 17456
+        },
+        {
+          "hedef": -1,
+          "b": 146,
+          "s": 205,
+          "t0": 19140,
+          "t1": 22802
+        },
+        {
+          "hedef": -1,
+          "b": 206,
+          "s": 282,
+          "t0": 24228,
+          "t1": 28486
+        },
+        {
+          "hedef": 0,
+          "b": 0,
+          "s": 21,
+          "t0": 30222,
+          "t1": 31788
+        },
+        {
+          "hedef": 1,
+          "b": 0,
+          "s": 69,
+          "t0": 33318,
+          "t1": 38081
+        },
+        {
+          "hedef": 1,
+          "b": 70,
+          "s": 161,
+          "t0": 39321,
+          "t1": 45097
+        },
+        {
+          "hedef": 1,
+          "b": 162,
+          "s": 278,
+          "t0": 46281,
+          "t1": 53544
+        },
+        {
+          "hedef": 2,
+          "b": 0,
+          "s": 14,
+          "t0": 55134,
+          "t1": 56331
+        },
+        {
+          "hedef": 3,
+          "b": 0,
+          "s": 58,
+          "t0": 57846,
+          "t1": 61517
+        },
+        {
+          "hedef": 3,
+          "b": 59,
+          "s": 205,
+          "t0": 62730,
+          "t1": 71967
+        },
+        {
+          "hedef": 3,
+          "b": 206,
+          "s": 335,
+          "t0": 73191,
+          "t1": 80915
+        },
+        {
+          "hedef": 3,
+          "b": 336,
+          "s": 428,
+          "t0": 82151,
+          "t1": 87941
+        },
+        {
+          "hedef": 3,
+          "b": 429,
+          "s": 522,
+          "t0": 89165,
+          "t1": 95178
+        },
+        {
+          "hedef": 3,
+          "b": 523,
+          "s": 587,
+          "t0": 96401,
+          "t1": 100915
+        },
+        {
+          "hedef": 3,
+          "b": 588,
+          "s": 618,
+          "t0": 102099,
+          "t1": 104178
+        },
+        {
+          "hedef": 3,
+          "b": 619,
+          "s": 717,
+          "t0": 105362,
+          "t1": 111033
+        },
+        {
+          "hedef": 4,
+          "b": 0,
+          "s": 20,
+          "t0": 112710,
+          "t1": 114210
+        },
+        {
+          "hedef": 5,
+          "b": 0,
+          "s": 138,
+          "t0": 115758,
+          "t1": 124863
+        },
+        {
+          "hedef": 5,
+          "b": 139,
+          "s": 258,
+          "t0": 126090,
+          "t1": 133550
+        },
+        {
+          "hedef": 5,
+          "b": 259,
+          "s": 339,
+          "t0": 134787,
+          "t1": 139958
+        },
+        {
+          "hedef": 5,
+          "b": 340,
+          "s": 482,
+          "t0": 141182,
+          "t1": 149353
+        },
+        {
+          "hedef": 5,
+          "b": 483,
+          "s": 566,
+          "t0": 149563,
+          "t1": 154892
+        },
+        {
+          "hedef": 6,
+          "b": 0,
+          "s": 17,
+          "t0": 156582,
+          "t1": 158003
+        },
+        {
+          "hedef": 7,
+          "b": 0,
+          "s": 55,
+          "t0": 159534,
+          "t1": 162929
+        },
+        {
+          "hedef": 7,
+          "b": 56,
+          "s": 108,
+          "t0": 164155,
+          "t1": 167550
+        },
+        {
+          "hedef": 7,
+          "b": 109,
+          "s": 149,
+          "t0": 168695,
+          "t1": 171208
+        },
+        {
+          "hedef": 7,
+          "b": 150,
+          "s": 231,
+          "t0": 172432,
+          "t1": 177892
+        },
+        {
+          "hedef": 7,
+          "b": 232,
+          "s": 259,
+          "t0": 179050,
+          "t1": 181010
+        },
+        {
+          "hedef": 7,
+          "b": 260,
+          "s": 347,
+          "t0": 182103,
+          "t1": 187405
+        },
+        {
+          "hedef": 8,
+          "b": 0,
+          "s": 29,
+          "t0": 189102,
+          "t1": 191247
+        },
+        {
+          "hedef": 9,
+          "b": 0,
+          "s": 108,
+          "t0": 192774,
+          "t1": 199656
+        },
+        {
+          "hedef": 9,
+          "b": 109,
+          "s": 183,
+          "t0": 200869,
+          "t1": 205974
+        },
+        {
+          "hedef": 9,
+          "b": 184,
+          "s": 294,
+          "t0": 207158,
+          "t1": 213829
+        },
+        {
+          "hedef": 9,
+          "b": 295,
+          "s": 402,
+          "t0": 215027,
+          "t1": 221487
+        },
+        {
+          "hedef": 9,
+          "b": 403,
+          "s": 514,
+          "t0": 222672,
+          "t1": 230474
+        },
+        {
+          "hedef": 9,
+          "b": 515,
+          "s": 665,
+          "t0": 231658,
+          "t1": 242843
+        },
+        {
+          "hedef": 9,
+          "b": 666,
+          "s": 737,
+          "t0": 244040,
+          "t1": 248264
+        }
+      ],
+      "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1357_v3_8baf7bc32c.mp3",
+      "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(U%CC%88c%CC%A7%20Aylar).mp3",
+      "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1357/04122026-cuma-hutbesi-u%CC%88c%CC%A7-aylar-(sesli-hutbe-t%C3%BCrk%C3%A7e-ingilizce-arap%C3%A7a)",
+      "ses_versiyon": 3,
+      "pdf_hash": "8baf7bc32c"
+    },
     {
       "id": "1353",
       "tarih": "27.11.2026",
@@ -1845,344 +2178,6 @@
       "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1336_v3.mp3",
       "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(Birlik%20ve%20Beraberlik-).mp3",
       "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1336/30102026-cuma-hutbesi-birlik-ve-beraberlik-(sesli-hutbe-t%C3%BCrk%C3%A7e-ingilizce-arap%C3%A7a)",
-      "ses_versiyon": 3
-    },
-    {
-      "id": "1333",
-      "tarih": "23.10.2026",
-      "tarih_uzun": "23 Ekim 2026 Cuma",
-      "tarih_iso": "2026-10-23",
-      "baslik": "Aile",
-      "okuma_suresi": "3 dk okuma",
-      "arapca_giris": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nوَاللّٰهُ جَعَلَ لَكُمْ مِنْ بُيُوتِكُمْ سَكَنًا …\nوَ قَالَ رَسُولُ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ :\nخَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ ...",
-      "bloklar": [
-        {
-          "tip": "hitap",
-          "metin": "Muhterem Müslümanlar!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "İnsanın hayata gözlerini açtığı, kişiliğinin ve değerlerinin şekillendiği ilk yer ailedir. İnsan; güzel sözün gönül aldığını, merhametin yaraları sardığını ailede öğrenir. Doğruluğun, büyüklerinin sözünde; merhametin, kendisine gösterilen şefkatte; adaletin ise kardeşler arasında kurulan dengede olduğunu orada tanır. Dünyanın hengâmesinde yorulan yüreğini, “Allah, evlerinizi sizin için bir huzur ve sükûn yeri yaptı…” [1] ayet-i kerimesinde buyrulduğu üzere ailesinde huzura kavuşturur."
-        },
-        {
-          "tip": "hitap",
-          "metin": "Aziz Müminler!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "Aile, sadece dünyevi bir birliktelik ya da geçici heveslerle kurulan bir hayat ortaklığı değildir. Bilakis aile; kişinin, hayatı boyunca sığınacağı en güvenli limandır. Aile; hastalığında anne babanın bakımını üstlenmek, ateşi yükseldiğinde evladının başında beklemek, bayram sabahında kucaklaşmaktır. Unutulmasın ki huzurevleri, çocuk evleri yapılabilir; fakat bir çocuğa şefkatle sarılacak annenin, ona güzel örnek olacak babanın, torununa masal anlatacak dede ve ninenin yeri doldurulamaz."
-        },
-        {
-          "tip": "hitap",
-          "metin": "Kıymetli Müslümanlar!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "Çocuklar, ilk dualarını annelerinin dizinde, namazlarını babalarının yanı başında öğrenirler. Büyüğe hürmeti, küçüğe şefkati; merhameti ve paylaşmayı aile ocağında görürler. Yalanın günah, kul hakkının ağır olduğunu ailede kavrarlar. Peygamber Efendimiz (s.a.s), “Hiçbir anne baba, çocuğuna güzel terbiyeden daha üstün bir miras bırakamaz” [2] buyurmuştur. Dolayısıyla çocuklarını ekranlara mahkûm edip ilgi göstermeyen bir anne ve baba, onları bu mirastan mahrum bırakıyor demektir."
-        },
-        {
-          "tip": "hitap",
-          "metin": "Değerli Kardeşlerim!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "Ailede kazanılan sorumluluk bilinci, toplum hayatına da yansır. Ailesinde sevgi, saygı, dostluk, arkadaşlık ve paylaşmayı öğrenen çocuklar; okulda, iş yerinde, hayatının her aşamasında örnek bir insan olurlar. Bununla birlikte ailesinde kavga ve şiddet gören, ilgisiz ve sevgisiz kalan çocuklar ise bu yaraların izlerini hayatları boyunca taşırlar."
-        },
-        {
-          "tip": "hitap",
-          "metin": "Değerli Anne Babalar!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "Sevgili Peygamberimiz (s.a.s), ‘Her birimizin ailemizden sorumlu olduğumuzu’ beyan etmiştir. [3] Çocuklarımızın kimlerle arkadaşlık ettiğini, sanal âlemde hangi uygulamalarda vakit geçirdiğini, ibadetlerini yapıp yapmadıklarını bilmek ve takip etmek bu beyanın gereğidir. Ailemize ayırdığımız vakit, karşılıklı yaptığımız fedakârlıklar birer ibadet mesabesindedir. Kim; evinin kapısından girerken günün yorgunluğunu dışarıda bırakır, ailesine vakit ayırır, güler yüz gösterirse Peygamberimiz (s.a.s)’in sünnetini ihya eder. Kim de bunu ihmal ederse kendisi ve ailesini Peygamberimiz (s.a.s)’in sünnetinden mahrum bırakır."
-        },
-        {
-          "tip": "hitap",
-          "metin": "Kıymetli Genç Kardeşlerim!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "Yuva kurmak; sizi günahlardan koruyacak bir kalkan, ruhunuza sükûnet verecek bir nimettir. Yuva kurmak; “Sizin en hayırlınız, ailesine karşı en hayırlı olanınızdır…” [4] buyuran Peygamber Efendimiz (s.a.s)’in nebevi mirasına yeni bir halka eklemektir. Unutmayalım ki Peygamberimiz (s.a.s)’in övgüsüne mazhar olacak nesiller yetiştirmek, ahirette amel defterinin açık kalmasına vesile olacaktır. Hutbemizi, Cenâb-ı Hakk’ın bizlere öğrettiği şu dua ile bitirelim: “Ey Rabbimiz! Eşlerimizi ve çocuklarımızı bize göz aydınlığı kıl ve bizi Allah’a karşı gelmekten sakınanlara önder eyle!” [5]"
-        }
-      ],
-      "dipnotlar": [
-        "1. Nahl, 16/80.",
-        "2. Tirmizî, Birr, 33.",
-        "3. Buhârî, Cum’a, 11; İstikrâz, 20.",
-        "4. Tirmizî, Menâkıb, 63.",
-        "5. Furkân, 25/74."
-      ],
-      "zamanlar": [
-        {
-          "hedef": -1,
-          "b": 0,
-          "s": 37,
-          "t0": 7596,
-          "t1": 9994
-        },
-        {
-          "hedef": -1,
-          "b": 38,
-          "s": 88,
-          "t0": 11604,
-          "t1": 14816
-        },
-        {
-          "hedef": -1,
-          "b": 89,
-          "s": 149,
-          "t0": 16500,
-          "t1": 20206
-        },
-        {
-          "hedef": -1,
-          "b": 150,
-          "s": 186,
-          "t0": 21636,
-          "t1": 23671
-        },
-        {
-          "hedef": 0,
-          "b": 0,
-          "s": 21,
-          "t0": 25422,
-          "t1": 26988
-        },
-        {
-          "hedef": 1,
-          "b": 0,
-          "s": 90,
-          "t0": 28518,
-          "t1": 33966
-        },
-        {
-          "hedef": 1,
-          "b": 91,
-          "s": 171,
-          "t0": 35218,
-          "t1": 40573
-        },
-        {
-          "hedef": 1,
-          "b": 172,
-          "s": 318,
-          "t0": 41797,
-          "t1": 51073
-        },
-        {
-          "hedef": 1,
-          "b": 319,
-          "s": 424,
-          "t0": 52310,
-          "t1": 58968
-        },
-        {
-          "hedef": 1,
-          "b": 425,
-          "s": 489,
-          "t0": 59205,
-          "t1": 62902
-        },
-        {
-          "hedef": 2,
-          "b": 0,
-          "s": 14,
-          "t0": 64614,
-          "t1": 65811
-        },
-        {
-          "hedef": 3,
-          "b": 0,
-          "s": 98,
-          "t0": 67326,
-          "t1": 73273
-        },
-        {
-          "hedef": 3,
-          "b": 99,
-          "s": 168,
-          "t0": 74500,
-          "t1": 79210
-        },
-        {
-          "hedef": 3,
-          "b": 169,
-          "s": 301,
-          "t0": 80434,
-          "t1": 88947
-        },
-        {
-          "hedef": 3,
-          "b": 302,
-          "s": 492,
-          "t0": 90171,
-          "t1": 101960
-        },
-        {
-          "hedef": 4,
-          "b": 0,
-          "s": 21,
-          "t0": 103614,
-          "t1": 105088
-        },
-        {
-          "hedef": 5,
-          "b": 0,
-          "s": 93,
-          "t0": 106638,
-          "t1": 112283
-        },
-        {
-          "hedef": 5,
-          "b": 94,
-          "s": 173,
-          "t0": 113509,
-          "t1": 118970
-        },
-        {
-          "hedef": 5,
-          "b": 174,
-          "s": 233,
-          "t0": 120180,
-          "t1": 123917
-        },
-        {
-          "hedef": 5,
-          "b": 234,
-          "s": 356,
-          "t0": 125114,
-          "t1": 134167
-        },
-        {
-          "hedef": 5,
-          "b": 357,
-          "s": 483,
-          "t0": 135391,
-          "t1": 143088
-        },
-        {
-          "hedef": 6,
-          "b": 0,
-          "s": 20,
-          "t0": 144750,
-          "t1": 146224
-        },
-        {
-          "hedef": 7,
-          "b": 0,
-          "s": 63,
-          "t0": 147726,
-          "t1": 151950
-        },
-        {
-          "hedef": 7,
-          "b": 64,
-          "s": 209,
-          "t0": 153163,
-          "t1": 163308
-        },
-        {
-          "hedef": 7,
-          "b": 210,
-          "s": 348,
-          "t0": 164545,
-          "t1": 173268
-        },
-        {
-          "hedef": 8,
-          "b": 0,
-          "s": 21,
-          "t0": 174942,
-          "t1": 176468
-        },
-        {
-          "hedef": 9,
-          "b": 0,
-          "s": 96,
-          "t0": 178014,
-          "t1": 185251
-        },
-        {
-          "hedef": 9,
-          "b": 97,
-          "s": 271,
-          "t0": 186490,
-          "t1": 196938
-        },
-        {
-          "hedef": 9,
-          "b": 272,
-          "s": 364,
-          "t0": 198188,
-          "t1": 204148
-        },
-        {
-          "hedef": 9,
-          "b": 365,
-          "s": 523,
-          "t0": 205398,
-          "t1": 216583
-        },
-        {
-          "hedef": 9,
-          "b": 524,
-          "s": 621,
-          "t0": 217793,
-          "t1": 225490
-        },
-        {
-          "hedef": 10,
-          "b": 0,
-          "s": 26,
-          "t0": 227166,
-          "t1": 228942
-        },
-        {
-          "hedef": 11,
-          "b": 0,
-          "s": 90,
-          "t0": 230478,
-          "t1": 236373
-        },
-        {
-          "hedef": 11,
-          "b": 91,
-          "s": 169,
-          "t0": 237599,
-          "t1": 242573
-        },
-        {
-          "hedef": 11,
-          "b": 170,
-          "s": 251,
-          "t0": 242770,
-          "t1": 248823
-        },
-        {
-          "hedef": 11,
-          "b": 252,
-          "s": 394,
-          "t0": 250047,
-          "t1": 260625
-        },
-        {
-          "hedef": 11,
-          "b": 395,
-          "s": 475,
-          "t0": 261836,
-          "t1": 267178
-        },
-        {
-          "hedef": 11,
-          "b": 476,
-          "s": 587,
-          "t0": 268349,
-          "t1": 274875
-        }
-      ],
-      "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1333_v3.mp3",
-      "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(Aile).mp3",
-      "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1333/23102026-cuma-hutbesi-aile-(sesli-hutbe-t%C3%BCrk%C3%A7e-ingilizce-arap%C3%A7a)",
       "ses_versiyon": 3
     }
   ]

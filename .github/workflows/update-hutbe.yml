@@ -2,10 +2,15 @@ name: Haftalık Diyanet Cuma Hutbesi Güncelle
 
 on:
   schedule:
-    # Her gün 6 saatte bir düzenli kontrol (Diyanet ne zaman yayınlarsa yayınlasın yakalar — Cuma, Bayram, revizyon dahil)
-    - cron: '15 */6 * * *'
-    # Perşembe ve Cuma günleri Türkiye saatiyle 10:30, 12:30, 14:30, 16:30'da ek sık kontrol
-    - cron: '30 7,9,11,13 * * 4,5'
+    # 1. Her gün düzenli kontrol (TRT 05:19, 11:19, 17:19, 23:19 — Bayram & revizyonlar dahil)
+    - cron: '19 2,8,14,20 * * *'
+    # 2. Perşembe gündüz & akşam saatlik kontrol (Diyanet yayın penceresi: TRT 12:07 - 22:07)
+    - cron: '7 9,10,11,12,13,14,15,16,17,18,19 * * 4'
+    # 3. Cuma sabahı 09:00 bildiriminden ÖNCE yoğun kontrol (TRT 06:11, 06:41, 07:11, 07:41, 08:07, 08:27, 08:47)
+    - cron: '11,41 3,4 * * 5'
+    - cron: '7,27,47 5 * * 5'
+    # 4. Cuma 09:00 sonrası son dakika revizyon kontrolü (TRT 09:17, 10:17, 11:17)
+    - cron: '17 6,7,8 * * 5'
   workflow_dispatch:
 
 permissions:
