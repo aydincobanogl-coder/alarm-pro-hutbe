@@ -2,14 +2,16 @@ name: Haftalık Diyanet Cuma Hutbesi Güncelle
 
 on:
   schedule:
-    # 1. Her gün düzenli kontrol (TRT 05:19, 11:19, 17:19, 23:19 — Bayram & revizyonlar dahil)
-    - cron: '19 2,8,14,20 * * *'
+    # 1. Cumartesi-Çarşamba hafif Bayram/erken yayın kontrolü (TRT 11:19, 17:19)
+    - cron: '19 8,14 * * 0,1,2,3,6'
     # 2. Perşembe gündüz & akşam saatlik kontrol (Diyanet yayın penceresi: TRT 12:07 - 22:07)
     - cron: '7 9,10,11,12,13,14,15,16,17,18,19 * * 4'
-    # 3. Cuma sabahı 09:00 bildiriminden ÖNCE yoğun kontrol (TRT 06:11, 06:41, 07:11, 07:41, 08:07, 08:27, 08:47)
+    # 3. Cuma 09:00 öncesi yoğun kontrol (yeni hutbe bulununca otomatik atlanır: TRT 06:11, 06:41, 07:11, 07:41, 08:07, 08:47)
     - cron: '11,41 3,4 * * 5'
-    - cron: '7,27,47 5 * * 5'
-    # 4. Cuma 09:00 sonrası son dakika revizyon kontrolü (TRT 09:17, 10:17, 11:17)
+    - cron: '7,47 5 * * 5'
+    # 4. Cuma 08:27 (TRT) tek seferlik son dakika PDF revizyon kontrolü (09:00 bildiriminden hemen önce)
+    - cron: '27 5 * * 5'
+    # 5. Cuma 09:00 sonrası yedek kontrol (hutbe henüz gelmediyse çalışır: TRT 09:17, 10:17, 11:17)
     - cron: '17 6,7,8 * * 5'
   workflow_dispatch:
 
@@ -23,18 +25,78 @@ jobs:
       - name: Depoyu İndir
         uses: actions/checkout@v4
 
+      - name: Bu Haftanın Hutbesi Zaten Hazır mı Kontrol Et
+        id: precheck
+        env:
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os
+          from pathlib import Path
+
+          event = os.environ.get("GITHUB_EVENT_NAME", "")
+          sched = os.environ.get("GITHUB_SCHEDULE", "")
+          out_path = os.environ["GITHUB_OUTPUT"]
+
+          def write_out(val: bool, reason: str):
+              print(f"[PRECHECK] should_run={val} ({reason})")
+              with open(out_path, "a", encoding="utf-8") as f:
+                  f.write(f"should_run={'true' if val else 'false'}\n")
+
+          if event != "schedule":
+              write_out(True, f"manuel tetikleme ({event})")
+              raise SystemExit(0)
+
+          if sched == "27 5 * * 5":
+              write_out(True, "Cuma 08:27 son revizyon kontrolü")
+              raise SystemExit(0)
+
+          hutbe_file = Path("hutbe.json")
+          if not hutbe_file.exists():
+              write_out(True, "hutbe.json bulunamadı")
+              raise SystemExit(0)
+
+          try:
+              data = json.loads(hutbe_file.read_text(encoding="utf-8"))
+              guncel = data.get("guncel") or {}
+              tarih_iso = guncel.get("tarih_iso", "")
+              ai_url = guncel.get("ai_ses_url", "")
+              zamanlar = guncel.get("zamanlar") or []
+              audio_name = ai_url.rsplit("/", 1)[-1] if ai_url else ""
+              audio_path = Path("audio") / audio_name if audio_name else None
+              audio_ok = bool(audio_path and audio_path.exists() and audio_path.stat().st_size > 10_000)
+          except Exception as e:
+              write_out(True, f"hutbe.json okunamadı: {e}")
+              raise SystemExit(0)
+
+          now_tr = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3)))
+          today = now_tr.date()
+          days_until_fri = (4 - today.weekday()) % 7
+          target_iso = (today + datetime.timedelta(days=days_until_fri)).isoformat()
+
+          if tarih_iso >= target_iso and audio_ok and zamanlar:
+              write_out(False, f"Bu haftanın hutbesi ({tarih_iso} - {guncel.get('baslik')}) zaten hazır, atlanıyor")
+          else:
+              write_out(True, f"Hedef Cuma {target_iso}, mevcut {tarih_iso or 'yok'}")
+          PY
+
       - name: Python 3.12 Kur
+        if: steps.precheck.outputs.should_run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Bağımlılıkları Yükle (pypdf & edge-tts)
+        if: steps.precheck.outputs.should_run == 'true'
         run: pip install --no-cache-dir pypdf edge-tts
 
       - name: Diyanet Hutbesini Kontrol Et ve Yapay Zeka Sesini Üret
+        if: steps.precheck.outputs.should_run == 'true'
         run: python scripts/fetch_hutbe.py
 
       - name: Değişiklik Varsa Yayınla
+        if: steps.precheck.outputs.should_run == 'true'
         run: |
           git config user.name "Alarm-Pro Hutbe Bot"
           git config user.email "bot@alarmpro.local"
