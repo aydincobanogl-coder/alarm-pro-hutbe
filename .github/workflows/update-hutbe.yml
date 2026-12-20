@@ -2,17 +2,11 @@ name: Haftalık Diyanet Cuma Hutbesi Güncelle
 
 on:
   schedule:
-    # 1. Cumartesi-Çarşamba hafif Bayram/erken yayın kontrolü (TRT 11:19, 17:19)
-    - cron: '19 8,14 * * 0,1,2,3,6'
-    # 2. Perşembe gündüz & akşam saatlik kontrol (Diyanet yayın penceresi: TRT 12:07 - 22:07)
-    - cron: '7 9,10,11,12,13,14,15,16,17,18,19 * * 4'
-    # 3. Cuma 09:00 öncesi yoğun kontrol (yeni hutbe bulununca otomatik atlanır: TRT 06:11, 06:41, 07:11, 07:41, 08:07, 08:47)
-    - cron: '11,41 3,4 * * 5'
-    - cron: '7,47 5 * * 5'
-    # 4. Cuma 08:27 (TRT) tek seferlik son dakika PDF revizyon kontrolü (09:00 bildiriminden hemen önce)
-    - cron: '27 5 * * 5'
-    # 5. Cuma 09:00 sonrası yedek kontrol (hutbe henüz gelmediyse çalışır: TRT 09:17, 10:17, 11:17)
-    - cron: '17 6,7,8 * * 5'
+    # Sadece Perşembe 12:00'de başlar, 4 saatte bir kontrol eder, son kontrol Cuma 08:00'de yapılır (TRT = UTC+3):
+    # - Perşembe 12:00, 16:00, 20:00 TRT & Cuma 00:00 TRT -> Perşembe 09:00, 13:00, 17:00, 21:00 UTC
+    - cron: '0 9,13,17,21 * * 4'
+    # - Cuma 04:00 TRT & son kontrol Cuma 08:00 TRT -> Cuma 01:00, 05:00 UTC
+    - cron: '0 1,5 * * 5'
   workflow_dispatch:
 
 permissions:
@@ -29,14 +23,12 @@ jobs:
         id: precheck
         env:
           GITHUB_EVENT_NAME: ${{ github.event_name }}
-          GITHUB_SCHEDULE: ${{ github.event.schedule }}
         run: |
           python3 - <<'PY'
           import datetime, json, os
           from pathlib import Path
 
           event = os.environ.get("GITHUB_EVENT_NAME", "")
-          sched = os.environ.get("GITHUB_SCHEDULE", "")
           out_path = os.environ["GITHUB_OUTPUT"]
 
           def write_out(val: bool, reason: str):
@@ -46,10 +38,6 @@ jobs:
 
           if event != "schedule":
               write_out(True, f"manuel tetikleme ({event})")
-              raise SystemExit(0)
-
-          if sched == "27 5 * * 5":
-              write_out(True, "Cuma 08:27 son revizyon kontrolü")
               raise SystemExit(0)
 
           hutbe_file = Path("hutbe.json")
