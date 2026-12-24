@@ -1,15 +1,15 @@
 {
-  "guncelleme_zamani": "2026-12-17T15:45:56Z",
+  "guncelleme_zamani": "2026-12-24T16:09:29Z",
   "kaynak": "T.C. Diyanet İşleri Başkanlığı · Din Hizmetleri Genel Müdürlüğü",
   "ses_motoru": "TR:tr-TR-AhmetNeural + AR:ar-SA-HamedNeural + WordBoundary Sync (v3)",
   "guncel": {
-    "id": "1365",
-    "tarih": "18.12.2026",
-    "tarih_uzun": "18 Aralık 2026 Cuma",
-    "tarih_iso": "2026-12-18",
-    "baslik": "Söz Sorumluluğu",
+    "id": "1367",
+    "tarih": "25.12.2026",
+    "tarih_uzun": "25 Aralık 2026 Cuma",
+    "tarih_iso": "2026-12-25",
+    "baslik": "Muhasebe",
     "okuma_suresi": "3 dk okuma",
-    "arapca_giris": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nيَٓا اَيُّهَا الَّذ۪ينَ اٰمَنَُّٓوا اِنْ جَٓاءَكُّمْ فَاسِقٌ بِنَبَاٍ فَتَبَيَّنَُّٓوا اَنْ\nتُّص۪يبُّوا قَوْمًا بِجَهَالَةٍ فَتُّصْبِحُّوا عَلٰى مَا فَعَلْتُّمْ نَادِم۪ينَ .\nوَقَالَ رَسُّولُّ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ :\nكَفَى بِالْمَرْ ءِ إِثْمًا أَنْ يُحَدِّثَ بِكُلِ مَا سَمِعَ .",
+    "arapca_giris": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nيَٓا اَيُّهَا الَّذ۪ينَ اٰمَنُّوا اتَّقُّوا اللّٰهَ وَلْتَنْظُّرْ نَفْسٌ مَا قَدَّمَتْ\nلِغَدٍۚ وَاتَّقُّوا اللّٰٰهَ اِنَّ اللّٰهَ خَب۪يرٌ بِمَا تَعْمَلُّونَ .\nوَقَالَ رَسُّولُّ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ :\nاَ لْكَيِّسُ مَنْ دَانَ نَ فْسَهُ وَعَمِّلَ لِّمَا بَعْدَ الْمَوْتِّ ...",
     "bloklar": [
       {
         "tip": "hitap",
@@ -17,7 +17,7 @@
       },
       {
         "tip": "paragraf",
-        "metin": "Bilginin hızla yayıldığı, haberin anında dünyanın öteki ucuna ulaştığı bir dönemde yaşıyoruz. Teknolojik gelişmeler, iletişim alanında bizlere büyük kolaylıklar sunarken maalesef birçok tehlikeyi de beraberinde getirmektedir. Bu tehlikelerin başında ise dezenformasyon yani yanlış bilgilerin ve uydurma haberlerin kasıtlı bir şekilde dolaşıma sokulması gelmektedir."
+        "metin": "Zaman, bir su misali akıp gidiyor. Günler aylara, aylar yıllara eklenirken ömür sermayemiz yavaş yavaş tükeniyor. Her koparılan takvim yaprağı bizlere şu hakikatleri haykırıyor: Ey İnsan! Her günün paha biçilmez bir hazinedir ve ebedi hayata doğru attığın bir adımdır. Ey İnsan! Hayatının muhasebesini yapmalı, hesaba çekilmeden önce kendini hesaba çekmelisin. Ve Ey İnsan! Doğrularını ve yanlışlarını gözden geçirmeli, iyiliklere yol alırken kötülüklerden uzaklaşmalısın."
       },
       {
         "tip": "hitap",
@@ -25,292 +25,654 @@
       },
       {
         "tip": "paragraf",
-        "metin": "Şu hususu üzülerek müşahede ediyoruz ki, sosyal medyada, çoğu zaman gerçek ile kurgu, doğru ile yalan birbirine karıştırılarak verilmekte; insanın saygınlığı, ailenin mahremiyeti ve toplumun huzuru hedef alınmaktadır. Aziz Kardeşlerim Dikkat Edelim! Asılsız bir söylentinin yayılması kolay, bıraktığı izi silmek zordur. Gerçek ortaya çıksa dahi uzun süre zihinlerde şüphe kalmakta, gönüllerde açılan yaralar kapanmamaktadır. Üstelik bu durum; ailelerin dağılmasına, kurumlarımızın yıpratılmasına ve insanların birbirlerine düşman olmasına yol açmaktadır. Dolayısıyla kişinin, “Ben başkalarının gönderilerini paylaşıyorum” diyerek aslını bilmediği ya da araştırmadığı söylemlerin ve görsellerin yayılmasına ortak olması, elindeki imkânı kötüye kullanmasıdır, daha kötüsü yalanın taşıyıcılığını üstlenmesidir. Allah Resûlü (s.a.s) bir hadis-i şeriflerinde, “Her duyduğunu söylemesi kişiye günah olarak yeter!” [1] buyurmaktadır."
+        "metin": "Bir ayet-i kerimede Yüce Rabbimiz şöyle buyurmaktadır: “Ey iman edenler! Allah’a karşı gelmekten sakının ve herkes, yarın için önceden ne göndermiş olduğuna baksın. Allah’a karşı gelmekten sakının. Şüphesiz Allah, yaptıklarınızdan hakkıyla haberdardır.” [1] Bu ilahi ikaz, geçmişin pişmanlıklarına hapsolmamız için değildir. Bu ilahi ikaz; Rabbimize, kendimize, ailemize ve çevremize karşı sorumluluklarımızı ne ölçüde yerine getirdiğimizi vicdan terazimizde tartmak içindir. Bu ilahi ikaz; “Yarın başlarım!” diye ertelediğimiz ibadetlerin mahcubiyetini, kırdığımız gönüllerin sızısını, bir iyiliği ertelemenin hüznünü içimizde hissetmemiz içindir. Bu ilahi ikaz; kalbimizi hasetten, dilimizi yalandan, gözümüzü haramdan korumamız; hatalarımızı fark etmemiz, günahlarımıza tövbe etmemiz içindir."
       },
       {
         "tip": "hitap",
-        "metin": "Değerli Müslümanlar!"
+        "metin": "Kardeşlerim!"
       },
       {
         "tip": "paragraf",
-        "metin": "Ülkemizin coğrafi ve tarihsel konumu, aziz milletimizin dünyanın neresinde olursa olsun mazlumların yanında yer alması, her alanda olduğu gibi dijital mecralarda da uyanık olmamızı gerekli kılmaktadır. Kıymetli Kardeşlerim! Peki, nasıl uyanık kalacağız ve ne yapacağız diye sorarsak? “Ey iman edenler! Eğer bir fâsık size bir haber getirirse onun doğruluğunu araştırın. Yoksa bilmeden bir topluluğa kötülük edersiniz de sonra yaptığınıza pişman olursunuz” [2] ayet-i kerimesini kendimize rehber edineceğiz. Belli mihraklar tarafından üretilen; birlik, beraberlik ve muhabbetimizi hedef alan sistematik bilgi çarpıtmalarına geçit vermeyeceğiz. Yüce Rabbimizin, “Hakkında kesin bilgi sahibi olmadığın şeyin peşine düşme. Çünkü kulak, göz ve kalp, bunların hepsi ondan sorumludur” [3] uyarısını dikkate alacağız. Söylediğimiz her sözün, paylaştığımız her bilginin ve yaptığımız her yorumun ilahi mizanda bir karşılığı olduğunu bileceğiz."
+        "metin": "Yeni bir miladi yılın arefesindeyiz. Bu günler; hanelerin, işyerlerinin ve sokakların inancımızda ve kültürümüzde yeri olmayan semboller ve figürlerle donatıldığı günler olmamalıdır. Bu günler; kimliğimizle bağdaşmayan eğlencelerin düzenlendiği, kazanana hiçbir hayır getirmeyen kumar, piyango ve şans oyunlarına tamah edildiği günler olmamalıdır. Bugünlerde önceliğimiz; ömrümüzü nerede tükettiğimizi, gençliğimizi nerede ve nasıl geçirdiğimizi, malımızı nereden kazanıp nereye harcadığımızı, öğrendiklerimizle amel edip etmediğimizi2 gözden geçirmek olmalıdır. Önceliğimiz, başkalarının yanlışlarıyla ilgilenmek yerine kendi kusurlarımızla yüzleşmek olmalıdır."
       },
       {
         "tip": "hitap",
-        "metin": "Kıymetli Müminler!"
+        "metin": "Aziz Müslümanlar!"
       },
       {
         "tip": "paragraf",
-        "metin": "Sanal dünyadan tamamen uzak duralım demiyoruz. Bu gerçekçi bir yaklaşım değildir. Zira hak ve hakikatin daha fazla insana ulaştırılması için bu mecraları kullanmak, çağımızın bize sunduğu hem büyük bir imkân hem de bir gerekliliktir. Bununla birlikte sanal dünyanın sağladığı görünmezlik ve mesafe hissi, oradaki eylemlerin gerçek hayatta bir sonuç doğurmayacağı vehmiyle kişiyi sorumsuzca davranmaya sürüklememelidir. Kaldı ki Müslüman, sosyal medyada yer alan bir sözün ya da görselin önce kaynağını sorgulamalı, doğruluğunu araştırmalı ve resmi açıklamaları takip etmeli, sonra beğenip paylaşmalıdır. Zira Müslüman bilir ki, başkalarının görmediği ve bilmediği durumlarda dahi Cenâb-ı Hak kendisini murakabe etmektedir. Hutbemizi, Hadîd sûresinde yer alan şu ayet-i kerimenin mealiyle bitiriyoruz: “…Nerede olursanız olun, Allah sizinle beraberdir. Ve Allah, yaptıklarınızı hakkıyla görendir. ” [4]"
+        "metin": "Geliniz, üç aylar gibi manevi bir iklimin içinden geçtiğimiz şu günlerde yaptıklarımızı ve yapamadıklarımızı muhasebe edelim. Bir seneye veda ederken kendimize şu soruları soralım: En son hangi muhtaca ve mazluma el uzattık? Hangi yetim ve öksüzün duasına talip olduk? En son hangi hastanın başucuna vardık? Hangi yaşlının gönlünü hoş eyledik? Ailemizde sevgiyi, akrabalıkta merhameti ve komşulukta muhabbeti hâkim kılabildik mi? Anne ve babamızın, eşimiz ve çocuklarımızın haklarını gözetebildik mi? Hayrın anahtarı şerrin kilidi olabildik mi? Hâsılı Kardeşlerim! Cenâb-ı Hakk’a layık bir kul, Sevgili Peygamberimiz (s.a.s)’e layık bir ümmet olabildik mi? Bu vesile ile yeni miladi yılın vatanımıza, milletimize ve bütün İslam âlemine hayırlı olmasını Cenâb-ı Hak’tan niyaz ediyoruz. Hutbemizi, Peygamber Efendimiz (s.a.s)’in şu hadis-i şerifleriyle bitiriyoruz: “Akıllı kişi kendisini hesaba çeken ve ölümden sonrası için çalışandır...” [3]"
       }
     ],
     "dipnotlar": [
-      "1. Ebû Dâvûd, Edeb, 80.",
-      "2. Hucurât, 49/6.",
-      "3. İsrâ, 17/36.",
-      "4. Hadîd, 57/4."
+      "1. Haşr, 59/18.",
+      "2. Tirmizî, Sıfatü’l-kıyâme, 1.",
+      "3. Tirmizî, Sıfatü’l-kıyâme, 25."
     ],
     "zamanlar": [
       {
         "hedef": -1,
         "b": 0,
         "s": 37,
-        "t0": 8196,
-        "t1": 10594
+        "t0": 7908,
+        "t1": 10306
       },
       {
         "hedef": -1,
         "b": 38,
-        "s": 335,
-        "t0": 12204,
-        "t1": 28279
+        "s": 331,
+        "t0": 11916,
+        "t1": 28093
       },
       {
         "hedef": 0,
         "b": 0,
         "s": 21,
-        "t0": 29958,
-        "t1": 31524
+        "t0": 28950,
+        "t1": 30516
       },
       {
         "hedef": 1,
         "b": 0,
-        "s": 93,
-        "t0": 33054,
-        "t1": 38765
+        "s": 34,
+        "t0": 32046,
+        "t1": 34586
       },
       {
         "hedef": 1,
-        "b": 94,
-        "s": 225,
-        "t0": 39965,
-        "t1": 47978
+        "b": 35,
+        "s": 113,
+        "t0": 35825,
+        "t1": 41075
       },
       {
         "hedef": 1,
-        "b": 226,
-        "s": 365,
-        "t0": 49228,
-        "t1": 57728
+        "b": 114,
+        "s": 187,
+        "t0": 42338,
+        "t1": 47259
+      },
+      {
+        "hedef": 1,
+        "b": 188,
+        "s": 268,
+        "t0": 48430,
+        "t1": 53365
+      },
+      {
+        "hedef": 1,
+        "b": 269,
+        "s": 278,
+        "t0": 54601,
+        "t1": 55470
+      },
+      {
+        "hedef": 1,
+        "b": 279,
+        "s": 360,
+        "t0": 56588,
+        "t1": 62036
+      },
+      {
+        "hedef": 1,
+        "b": 361,
+        "s": 373,
+        "t0": 63233,
+        "t1": 64233
+      },
+      {
+        "hedef": 1,
+        "b": 374,
+        "s": 472,
+        "t0": 65351,
+        "t1": 71536
       },
       {
         "hedef": 2,
         "b": 0,
         "s": 14,
-        "t0": 59406,
-        "t1": 60603
+        "t0": 73206,
+        "t1": 74403
       },
       {
         "hedef": 3,
         "b": 0,
-        "s": 217,
-        "t0": 62118,
-        "t1": 76447
+        "s": 72,
+        "t0": 75918,
+        "t1": 80734
       },
       {
         "hedef": 3,
-        "b": 218,
-        "s": 249,
-        "t0": 77687,
-        "t1": 79805
+        "b": 73,
+        "s": 164,
+        "t0": 81921,
+        "t1": 87776
       },
       {
         "hedef": 3,
-        "b": 250,
-        "s": 319,
-        "t0": 80976,
-        "t1": 85700
+        "b": 165,
+        "s": 197,
+        "t0": 88960,
+        "t1": 91065
       },
       {
         "hedef": 3,
-        "b": 320,
-        "s": 424,
-        "t0": 86950,
-        "t1": 93884
+        "b": 198,
+        "s": 257,
+        "t0": 92237,
+        "t1": 95750
       },
       {
         "hedef": 3,
-        "b": 425,
-        "s": 554,
-        "t0": 95134,
-        "t1": 103068
+        "b": 258,
+        "s": 324,
+        "t0": 96987,
+        "t1": 101579
       },
       {
         "hedef": 3,
-        "b": 555,
-        "s": 807,
-        "t0": 104292,
-        "t1": 119805
+        "b": 325,
+        "s": 475,
+        "t0": 102816,
+        "t1": 112855
       },
       {
         "hedef": 3,
-        "b": 808,
-        "s": 911,
-        "t0": 121042,
-        "t1": 128463
+        "b": 476,
+        "s": 508,
+        "t0": 114079,
+        "t1": 116539
       },
       {
         "hedef": 3,
-        "b": 912,
-        "s": 926,
-        "t0": 128594,
-        "t1": 129397
+        "b": 509,
+        "s": 648,
+        "t0": 116684,
+        "t1": 124947
+      },
+      {
+        "hedef": 3,
+        "b": 649,
+        "s": 795,
+        "t0": 126184,
+        "t1": 136263
       },
       {
         "hedef": 4,
         "b": 0,
-        "s": 20,
-        "t0": 131070,
-        "t1": 132570
+        "s": 12,
+        "t0": 137934,
+        "t1": 138855
       },
       {
         "hedef": 5,
         "b": 0,
-        "s": 201,
-        "t0": 134118,
-        "t1": 146802
+        "s": 36,
+        "t0": 140334,
+        "t1": 142584
       },
       {
         "hedef": 5,
-        "b": 202,
-        "s": 223,
-        "t0": 148055,
-        "t1": 149516
+        "b": 37,
+        "s": 182,
+        "t0": 143745,
+        "t1": 152758
       },
       {
         "hedef": 5,
-        "b": 224,
-        "s": 283,
-        "t0": 150673,
-        "t1": 154568
+        "b": 183,
+        "s": 347,
+        "t0": 153995,
+        "t1": 164403
       },
       {
         "hedef": 5,
-        "b": 284,
-        "s": 301,
-        "t0": 155700,
-        "t1": 157081
+        "b": 348,
+        "s": 562,
+        "t0": 165626,
+        "t1": 179850
       },
       {
         "hedef": 5,
-        "b": 302,
-        "s": 369,
-        "t0": 158226,
-        "t1": 162318
-      },
-      {
-        "hedef": 5,
-        "b": 370,
-        "s": 506,
-        "t0": 163476,
-        "t1": 171739
-      },
-      {
-        "hedef": 5,
-        "b": 507,
-        "s": 642,
-        "t0": 172937,
-        "t1": 181700
-      },
-      {
-        "hedef": 5,
-        "b": 643,
-        "s": 718,
-        "t0": 182884,
-        "t1": 187634
-      },
-      {
-        "hedef": 5,
-        "b": 719,
-        "s": 809,
-        "t0": 188831,
-        "t1": 194568
-      },
-      {
-        "hedef": 5,
-        "b": 810,
-        "s": 934,
-        "t0": 195739,
-        "t1": 203358
+        "b": 563,
+        "s": 662,
+        "t0": 181100,
+        "t1": 187074
       },
       {
         "hedef": 6,
         "b": 0,
-        "s": 18,
-        "t0": 205014,
-        "t1": 206211
+        "s": 17,
+        "t0": 188766,
+        "t1": 190187
       },
       {
         "hedef": 7,
         "b": 0,
-        "s": 46,
-        "t0": 207726,
-        "t1": 211002
+        "s": 125,
+        "t0": 191718,
+        "t1": 199244
       },
       {
         "hedef": 7,
-        "b": 47,
-        "s": 81,
-        "t0": 212176,
-        "t1": 214466
+        "b": 126,
+        "s": 224,
+        "t0": 200444,
+        "t1": 206931
       },
       {
         "hedef": 7,
-        "b": 82,
-        "s": 233,
-        "t0": 215676,
-        "t1": 225268
+        "b": 225,
+        "s": 268,
+        "t0": 208116,
+        "t1": 210997
       },
       {
         "hedef": 7,
-        "b": 234,
-        "s": 418,
-        "t0": 226479,
-        "t1": 237834
+        "b": 269,
+        "s": 307,
+        "t0": 212194,
+        "t1": 214734
       },
       {
         "hedef": 7,
-        "b": 419,
-        "s": 603,
-        "t0": 239084,
-        "t1": 250702
+        "b": 308,
+        "s": 343,
+        "t0": 215918,
+        "t1": 218076
       },
       {
         "hedef": 7,
-        "b": 604,
-        "s": 722,
-        "t0": 251939,
-        "t1": 259281
+        "b": 344,
+        "s": 429,
+        "t0": 219260,
+        "t1": 224944
       },
       {
         "hedef": 7,
-        "b": 723,
-        "s": 851,
-        "t0": 260531,
-        "t1": 268900
+        "b": 430,
+        "s": 500,
+        "t0": 226116,
+        "t1": 230497
       },
       {
         "hedef": 7,
-        "b": 852,
-        "s": 895,
-        "t0": 270124,
-        "t1": 272992
+        "b": 501,
+        "s": 544,
+        "t0": 231681,
+        "t1": 234444
       },
       {
         "hedef": 7,
-        "b": 896,
-        "s": 901,
-        "t0": 272992,
-        "t1": 273142
+        "b": 545,
+        "s": 564,
+        "t0": 235655,
+        "t1": 237050
+      },
+      {
+        "hedef": 7,
+        "b": 565,
+        "s": 656,
+        "t0": 238208,
+        "t1": 245444
+      },
+      {
+        "hedef": 7,
+        "b": 657,
+        "s": 784,
+        "t0": 246642,
+        "t1": 254721
+      },
+      {
+        "hedef": 7,
+        "b": 785,
+        "s": 942,
+        "t0": 255787,
+        "t1": 266892
       }
     ],
-    "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1365_v3_d676cf535a.mp3",
-    "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(S%C3%B6z%20Sorumlulu%C4%9Fu).mp3",
-    "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1365/18122026-cuma-hutbesi-s%C3%B6z-sorumlulu%C4%9Fu-(sesli-hutbe-t%C3%BCrk%C3%A7e)",
+    "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1367_v3_6299d6d95c.mp3",
+    "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(Muhasebe).mp3",
+    "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1367/25122026-cuma-hutbesi-muhasebe-(sesli-hutbe-t%C3%BCrk%C3%A7e)",
     "ses_versiyon": 3,
-    "pdf_hash": "d676cf535a"
+    "pdf_hash": "6299d6d95c"
   },
   "hutbeler": [
+    {
+      "id": "1367",
+      "tarih": "25.12.2026",
+      "tarih_uzun": "25 Aralık 2026 Cuma",
+      "tarih_iso": "2026-12-25",
+      "baslik": "Muhasebe",
+      "okuma_suresi": "3 dk okuma",
+      "arapca_giris": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ\nيَٓا اَيُّهَا الَّذ۪ينَ اٰمَنُّوا اتَّقُّوا اللّٰهَ وَلْتَنْظُّرْ نَفْسٌ مَا قَدَّمَتْ\nلِغَدٍۚ وَاتَّقُّوا اللّٰٰهَ اِنَّ اللّٰهَ خَب۪يرٌ بِمَا تَعْمَلُّونَ .\nوَقَالَ رَسُّولُّ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ :\nاَ لْكَيِّسُ مَنْ دَانَ نَ فْسَهُ وَعَمِّلَ لِّمَا بَعْدَ الْمَوْتِّ ...",
+      "bloklar": [
+        {
+          "tip": "hitap",
+          "metin": "Muhterem Müslümanlar!"
+        },
+        {
+          "tip": "paragraf",
+          "metin": "Zaman, bir su misali akıp gidiyor. Günler aylara, aylar yıllara eklenirken ömür sermayemiz yavaş yavaş tükeniyor. Her koparılan takvim yaprağı bizlere şu hakikatleri haykırıyor: Ey İnsan! Her günün paha biçilmez bir hazinedir ve ebedi hayata doğru attığın bir adımdır. Ey İnsan! Hayatının muhasebesini yapmalı, hesaba çekilmeden önce kendini hesaba çekmelisin. Ve Ey İnsan! Doğrularını ve yanlışlarını gözden geçirmeli, iyiliklere yol alırken kötülüklerden uzaklaşmalısın."
+        },
+        {
+          "tip": "hitap",
+          "metin": "Aziz Müminler!"
+        },
+        {
+          "tip": "paragraf",
+          "metin": "Bir ayet-i kerimede Yüce Rabbimiz şöyle buyurmaktadır: “Ey iman edenler! Allah’a karşı gelmekten sakının ve herkes, yarın için önceden ne göndermiş olduğuna baksın. Allah’a karşı gelmekten sakının. Şüphesiz Allah, yaptıklarınızdan hakkıyla haberdardır.” [1] Bu ilahi ikaz, geçmişin pişmanlıklarına hapsolmamız için değildir. Bu ilahi ikaz; Rabbimize, kendimize, ailemize ve çevremize karşı sorumluluklarımızı ne ölçüde yerine getirdiğimizi vicdan terazimizde tartmak içindir. Bu ilahi ikaz; “Yarın başlarım!” diye ertelediğimiz ibadetlerin mahcubiyetini, kırdığımız gönüllerin sızısını, bir iyiliği ertelemenin hüznünü içimizde hissetmemiz içindir. Bu ilahi ikaz; kalbimizi hasetten, dilimizi yalandan, gözümüzü haramdan korumamız; hatalarımızı fark etmemiz, günahlarımıza tövbe etmemiz içindir."
+        },
+        {
+          "tip": "hitap",
+          "metin": "Kardeşlerim!"
+        },
+        {
+          "tip": "paragraf",
+          "metin": "Yeni bir miladi yılın arefesindeyiz. Bu günler; hanelerin, işyerlerinin ve sokakların inancımızda ve kültürümüzde yeri olmayan semboller ve figürlerle donatıldığı günler olmamalıdır. Bu günler; kimliğimizle bağdaşmayan eğlencelerin düzenlendiği, kazanana hiçbir hayır getirmeyen kumar, piyango ve şans oyunlarına tamah edildiği günler olmamalıdır. Bugünlerde önceliğimiz; ömrümüzü nerede tükettiğimizi, gençliğimizi nerede ve nasıl geçirdiğimizi, malımızı nereden kazanıp nereye harcadığımızı, öğrendiklerimizle amel edip etmediğimizi2 gözden geçirmek olmalıdır. Önceliğimiz, başkalarının yanlışlarıyla ilgilenmek yerine kendi kusurlarımızla yüzleşmek olmalıdır."
+        },
+        {
+          "tip": "hitap",
+          "metin": "Aziz Müslümanlar!"
+        },
+        {
+          "tip": "paragraf",
+          "metin": "Geliniz, üç aylar gibi manevi bir iklimin içinden geçtiğimiz şu günlerde yaptıklarımızı ve yapamadıklarımızı muhasebe edelim. Bir seneye veda ederken kendimize şu soruları soralım: En son hangi muhtaca ve mazluma el uzattık? Hangi yetim ve öksüzün duasına talip olduk? En son hangi hastanın başucuna vardık? Hangi yaşlının gönlünü hoş eyledik? Ailemizde sevgiyi, akrabalıkta merhameti ve komşulukta muhabbeti hâkim kılabildik mi? Anne ve babamızın, eşimiz ve çocuklarımızın haklarını gözetebildik mi? Hayrın anahtarı şerrin kilidi olabildik mi? Hâsılı Kardeşlerim! Cenâb-ı Hakk’a layık bir kul, Sevgili Peygamberimiz (s.a.s)’e layık bir ümmet olabildik mi? Bu vesile ile yeni miladi yılın vatanımıza, milletimize ve bütün İslam âlemine hayırlı olmasını Cenâb-ı Hak’tan niyaz ediyoruz. Hutbemizi, Peygamber Efendimiz (s.a.s)’in şu hadis-i şerifleriyle bitiriyoruz: “Akıllı kişi kendisini hesaba çeken ve ölümden sonrası için çalışandır...” [3]"
+        }
+      ],
+      "dipnotlar": [
+        "1. Haşr, 59/18.",
+        "2. Tirmizî, Sıfatü’l-kıyâme, 1.",
+        "3. Tirmizî, Sıfatü’l-kıyâme, 25."
+      ],
+      "zamanlar": [
+        {
+          "hedef": -1,
+          "b": 0,
+          "s": 37,
+          "t0": 7908,
+          "t1": 10306
+        },
+        {
+          "hedef": -1,
+          "b": 38,
+          "s": 331,
+          "t0": 11916,
+          "t1": 28093
+        },
+        {
+          "hedef": 0,
+          "b": 0,
+          "s": 21,
+          "t0": 28950,
+          "t1": 30516
+        },
+        {
+          "hedef": 1,
+          "b": 0,
+          "s": 34,
+          "t0": 32046,
+          "t1": 34586
+        },
+        {
+          "hedef": 1,
+          "b": 35,
+          "s": 113,
+          "t0": 35825,
+          "t1": 41075
+        },
+        {
+          "hedef": 1,
+          "b": 114,
+          "s": 187,
+          "t0": 42338,
+          "t1": 47259
+        },
+        {
+          "hedef": 1,
+          "b": 188,
+          "s": 268,
+          "t0": 48430,
+          "t1": 53365
+        },
+        {
+          "hedef": 1,
+          "b": 269,
+          "s": 278,
+          "t0": 54601,
+          "t1": 55470
+        },
+        {
+          "hedef": 1,
+          "b": 279,
+          "s": 360,
+          "t0": 56588,
+          "t1": 62036
+        },
+        {
+          "hedef": 1,
+          "b": 361,
+          "s": 373,
+          "t0": 63233,
+          "t1": 64233
+        },
+        {
+          "hedef": 1,
+          "b": 374,
+          "s": 472,
+          "t0": 65351,
+          "t1": 71536
+        },
+        {
+          "hedef": 2,
+          "b": 0,
+          "s": 14,
+          "t0": 73206,
+          "t1": 74403
+        },
+        {
+          "hedef": 3,
+          "b": 0,
+          "s": 72,
+          "t0": 75918,
+          "t1": 80734
+        },
+        {
+          "hedef": 3,
+          "b": 73,
+          "s": 164,
+          "t0": 81921,
+          "t1": 87776
+        },
+        {
+          "hedef": 3,
+          "b": 165,
+          "s": 197,
+          "t0": 88960,
+          "t1": 91065
+        },
+        {
+          "hedef": 3,
+          "b": 198,
+          "s": 257,
+          "t0": 92237,
+          "t1": 95750
+        },
+        {
+          "hedef": 3,
+          "b": 258,
+          "s": 324,
+          "t0": 96987,
+          "t1": 101579
+        },
+        {
+          "hedef": 3,
+          "b": 325,
+          "s": 475,
+          "t0": 102816,
+          "t1": 112855
+        },
+        {
+          "hedef": 3,
+          "b": 476,
+          "s": 508,
+          "t0": 114079,
+          "t1": 116539
+        },
+        {
+          "hedef": 3,
+          "b": 509,
+          "s": 648,
+          "t0": 116684,
+          "t1": 124947
+        },
+        {
+          "hedef": 3,
+          "b": 649,
+          "s": 795,
+          "t0": 126184,
+          "t1": 136263
+        },
+        {
+          "hedef": 4,
+          "b": 0,
+          "s": 12,
+          "t0": 137934,
+          "t1": 138855
+        },
+        {
+          "hedef": 5,
+          "b": 0,
+          "s": 36,
+          "t0": 140334,
+          "t1": 142584
+        },
+        {
+          "hedef": 5,
+          "b": 37,
+          "s": 182,
+          "t0": 143745,
+          "t1": 152758
+        },
+        {
+          "hedef": 5,
+          "b": 183,
+          "s": 347,
+          "t0": 153995,
+          "t1": 164403
+        },
+        {
+          "hedef": 5,
+          "b": 348,
+          "s": 562,
+          "t0": 165626,
+          "t1": 179850
+        },
+        {
+          "hedef": 5,
+          "b": 563,
+          "s": 662,
+          "t0": 181100,
+          "t1": 187074
+        },
+        {
+          "hedef": 6,
+          "b": 0,
+          "s": 17,
+          "t0": 188766,
+          "t1": 190187
+        },
+        {
+          "hedef": 7,
+          "b": 0,
+          "s": 125,
+          "t0": 191718,
+          "t1": 199244
+        },
+        {
+          "hedef": 7,
+          "b": 126,
+          "s": 224,
+          "t0": 200444,
+          "t1": 206931
+        },
+        {
+          "hedef": 7,
+          "b": 225,
+          "s": 268,
+          "t0": 208116,
+          "t1": 210997
+        },
+        {
+          "hedef": 7,
+          "b": 269,
+          "s": 307,
+          "t0": 212194,
+          "t1": 214734
+        },
+        {
+          "hedef": 7,
+          "b": 308,
+          "s": 343,
+          "t0": 215918,
+          "t1": 218076
+        },
+        {
+          "hedef": 7,
+          "b": 344,
+          "s": 429,
+          "t0": 219260,
+          "t1": 224944
+        },
+        {
+          "hedef": 7,
+          "b": 430,
+          "s": 500,
+          "t0": 226116,
+          "t1": 230497
+        },
+        {
+          "hedef": 7,
+          "b": 501,
+          "s": 544,
+          "t0": 231681,
+          "t1": 234444
+        },
+        {
+          "hedef": 7,
+          "b": 545,
+          "s": 564,
+          "t0": 235655,
+          "t1": 237050
+        },
+        {
+          "hedef": 7,
+          "b": 565,
+          "s": 656,
+          "t0": 238208,
+          "t1": 245444
+        },
+        {
+          "hedef": 7,
+          "b": 657,
+          "s": 784,
+          "t0": 246642,
+          "t1": 254721
+        },
+        {
+          "hedef": 7,
+          "b": 785,
+          "s": 942,
+          "t0": 255787,
+          "t1": 266892
+        }
+      ],
+      "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1367_v3_6299d6d95c.mp3",
+      "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(Muhasebe).mp3",
+      "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1367/25122026-cuma-hutbesi-muhasebe-(sesli-hutbe-t%C3%BCrk%C3%A7e)",
+      "ses_versiyon": 3,
+      "pdf_hash": "6299d6d95c"
+    },
     {
       "id": "1365",
       "tarih": "18.12.2026",
@@ -1921,261 +2283,6 @@
       "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1350_v3.mp3",
       "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(Merhamet).mp3",
       "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1350/20112026-cuma-hutbesi-merhamet-(sesli-hutbe-t%C3%BCrk%C3%A7e-ingilizce-arap%C3%A7a)",
-      "ses_versiyon": 3
-    },
-    {
-      "id": "1342",
-      "tarih": "13.11.2026",
-      "tarih_uzun": "13 Kasım 2026 Cuma",
-      "tarih_iso": "2026-11-13",
-      "baslik": "Dijital Mecrada Ahlak",
-      "okuma_suresi": "3 dk okuma",
-      "arapca_giris": "",
-      "bloklar": [
-        {
-          "tip": "hitap",
-          "metin": "Muhterem Müslümanlar!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "İletişim teknolojilerinin büyük bir hızla geliştiği günümüzde, beşeri ve toplumsal ilişkilerimiz, “sosyal medya” adı verilen sanal mecralarda şekillenmeye başladı. Bilginin saniyeler içinde yayıldığı, kimliklerin dijital maskelerin arkasına gizlendiği, doğru ile yanlışı ayırmanın hayli zorlaştığı bu mecralar, bütün dünyada ahlaki erozyonun yaşanmasına sebebiyet vermektedir. Yaşadığımız bu gelişmeler ve değişimler, sorumluluklarımızı yeniden gözden geçirmeyi, dijital dünyada da edebi, mahremiyeti ve doğruluğu gözetmeyi bizlere vazife kılmaktadır."
-        },
-        {
-          "tip": "hitap",
-          "metin": "Sevgili Gençler!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "Hak ve hakikatin daha fazla insana ulaştırılması adına dijital mecraları etkin bir şekilde kullanmak hem çağın sunduğu imkân hem de gerekliliktir. Ne var ki değerlerini başkalarının beğenileriyle ölçen kimi insanlar, sosyal medya sebebiyle özünden kopabilmekte, beğenilme arzusuna kapılabilmekte, gösteriş ve tüketimin esiri haline gelebilmektedir. Bu ortamların sunduğu görünmezlik hissi de bazı insanları; tecessüs, yalan, hakaret ve iftira gibi yanlış davranışlara sevk edebilmektedir. Oysa ekranın diğer ucunda da incitilmemesi gereken bir gönül, haysiyeti korunması gereken bir insan vardır. Mümin, gerçek hayatta olduğu gibi sosyal medyada da ilkeli, tutarlı ve kontrollü hareket etmelidir. Söz ve davranışlarını, ahlaki bir süzgeçten geçirdikten sonra dijital mecralarda paylaşmalıdır. Sevgili Peygamberimiz (s.a.s), bir hadis-i şeriflerinde “Her duyduğunu söylemesi kişiye günah olarak yeter” [1] buyurmaktadır."
-        },
-        {
-          "tip": "hitap",
-          "metin": "Kıymetli Anneler ve Babalar!"
-        },
-        {
-          "tip": "hitap",
-          "metin": "Değerli Kardeşlerim!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "Dijital dünyanın bilinçsiz kullanımı, özellikle çocuklarımızı ve gençlerimizi olumsuz etkilemektedir. Sosyal medyada geçirilen uzun saatler, evlatlarımızın hayatın gerçeklerinden uzaklaşmasına, dikkatlerinin dağılmasına ve faydasız içeriklerle vakit kaybetmesine yol açabilmektedir. Ancak şu hususu asla unutmayalım ki; her birimiz, çocuklarımızı ve gençlerimizi dijital dünyanın tehlikelerine karşı korumakla ve onlara bilinçli teknoloji kullanımı konusunda rehberlik etmekle sorumluyuz."
-        },
-        {
-          "tip": "hitap",
-          "metin": "Aziz Müminler!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "Yüce Rabbimiz, “Hakkında bilgin olmayan şeyin ardına düşme! Çünkü kulak, göz ve gönül, bunların hepsi ondan sorumludur” [2] uyarısında bulunmaktadır. Bize düşen; Cenâb-ı Hakk’ın hepimizi murakabe ettiğinin bilinciyle hareket etmek; söylediğimiz sözlerin, paylaştığımız bilgilerin ve yaptığımız yorumların doğuracağı sonuçları hesaba katmaktır. Dijital mecraları samimiyetin, kardeşliğin, hakikatin ve güzel ahlakın yayılmasına vesile kılmaktır."
-        },
-        {
-          "tip": "hitap",
-          "metin": "Kardeşlerim!"
-        },
-        {
-          "tip": "paragraf",
-          "metin": "Belki bu hutbeyi dinlerken bile gözlerimiz telefon ekranlarına hapsolabiliyor; zihnimiz, sanal akışın gürültüsünden söylenenleri duyamayabiliyor. Bu sözlerimi; siz kıymetli kardeşlerimi kırmak için değil, bir farkındalık oluşturmak için ifade ediyorum. Zira avucumuzdaki ekranlar, farkına varmadan vaktimizin çoğunu alırken; yanı başımızdaki bir sohbetin bereketinden, ailemizle paylaşacağımız muhabbetten, evlatlarımıza bırakacağımız hatıralardan bizleri mahrum bırakabilmektedir. Hutbemizi, bir ayet-i kerimenin mealiyle bitiriyoruz: “Kurtuluşa eren müminler, faydasız işlerden ve boş sözlerden yüz çevirirler.” [3]"
-        }
-      ],
-      "dipnotlar": [
-        "1. Ebû Dâvûd, Edeb, 80.",
-        "2. İsrâ, 17/36.",
-        "3. Mü’minûn, 23/3."
-      ],
-      "zamanlar": [
-        {
-          "hedef": 0,
-          "b": 0,
-          "s": 21,
-          "t0": 8670,
-          "t1": 10236
-        },
-        {
-          "hedef": 1,
-          "b": 0,
-          "s": 163,
-          "t0": 11766,
-          "t1": 22253
-        },
-        {
-          "hedef": 1,
-          "b": 164,
-          "s": 376,
-          "t0": 23479,
-          "t1": 37045
-        },
-        {
-          "hedef": 1,
-          "b": 377,
-          "s": 551,
-          "t0": 38295,
-          "t1": 49400
-        },
-        {
-          "hedef": 2,
-          "b": 0,
-          "s": 16,
-          "t0": 51078,
-          "t1": 52223
-        },
-        {
-          "hedef": 3,
-          "b": 0,
-          "s": 146,
-          "t0": 53742,
-          "t1": 62742
-        },
-        {
-          "hedef": 3,
-          "b": 147,
-          "s": 348,
-          "t0": 63955,
-          "t1": 76639
-        },
-        {
-          "hedef": 3,
-          "b": 349,
-          "s": 488,
-          "t0": 77903,
-          "t1": 86850
-        },
-        {
-          "hedef": 3,
-          "b": 489,
-          "s": 596,
-          "t0": 88100,
-          "t1": 94613
-        },
-        {
-          "hedef": 3,
-          "b": 597,
-          "s": 696,
-          "t0": 95850,
-          "t1": 102363
-        },
-        {
-          "hedef": 3,
-          "b": 697,
-          "s": 792,
-          "t0": 103626,
-          "t1": 110021
-        },
-        {
-          "hedef": 3,
-          "b": 793,
-          "s": 919,
-          "t0": 111271,
-          "t1": 120429
-        },
-        {
-          "hedef": 4,
-          "b": 0,
-          "s": 28,
-          "t0": 122094,
-          "t1": 123923
-        },
-        {
-          "hedef": 5,
-          "b": 0,
-          "s": 20,
-          "t0": 125454,
-          "t1": 126928
-        },
-        {
-          "hedef": 6,
-          "b": 0,
-          "s": 101,
-          "t0": 128430,
-          "t1": 134733
-        },
-        {
-          "hedef": 6,
-          "b": 102,
-          "s": 282,
-          "t0": 135959,
-          "t1": 147538
-        },
-        {
-          "hedef": 6,
-          "b": 283,
-          "s": 488,
-          "t0": 148775,
-          "t1": 161656
-        },
-        {
-          "hedef": 7,
-          "b": 0,
-          "s": 14,
-          "t0": 163326,
-          "t1": 164523
-        },
-        {
-          "hedef": 8,
-          "b": 0,
-          "s": 59,
-          "t0": 166038,
-          "t1": 169880
-        },
-        {
-          "hedef": 8,
-          "b": 60,
-          "s": 149,
-          "t0": 171054,
-          "t1": 176593
-        },
-        {
-          "hedef": 8,
-          "b": 150,
-          "s": 343,
-          "t0": 177830,
-          "t1": 189528
-        },
-        {
-          "hedef": 8,
-          "b": 344,
-          "s": 444,
-          "t0": 190738,
-          "t1": 197370
-        },
-        {
-          "hedef": 9,
-          "b": 0,
-          "s": 12,
-          "t0": 199038,
-          "t1": 199959
-        },
-        {
-          "hedef": 10,
-          "b": 0,
-          "s": 145,
-          "t0": 201438,
-          "t1": 210386
-        },
-        {
-          "hedef": 10,
-          "b": 146,
-          "s": 252,
-          "t0": 211651,
-          "t1": 218388
-        },
-        {
-          "hedef": 10,
-          "b": 253,
-          "s": 481,
-          "t0": 219546,
-          "t1": 234178
-        },
-        {
-          "hedef": 10,
-          "b": 482,
-          "s": 617,
-          "t0": 235414,
-          "t1": 243967
-        }
-      ],
-      "ai_ses_url": "https://raw.githubusercontent.com/aydincobanogl-coder/alarm-pro-hutbe/main/audio/hutbe_1342_v3.mp3",
-      "diyanet_ses_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Sesli%20Hutbe%20(Dijital%20Mecrada%20Ahlak).mp3",
-      "kaynak_url": "https://dinhizmetleri.diyanet.gov.tr/Detay/1342/13112026-cuma-hutbesi-dijital-mecrada-ahlak-(sesli-hutbe-t%C3%BCrk%C3%A7e-ingilizce-arap%C3%A7a)",
       "ses_versiyon": 3
     }
   ]
