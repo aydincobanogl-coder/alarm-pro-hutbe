@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hesap ve Veri Silme — Alarm Pro: Ezan, Namaz, Kuran</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #FAF6EE; color: #2B1F2E; margin: 0; padding: 24px; line-height: 1.7; }
+    .card { max-width: 780px; margin: 16px auto; background: #FFFDF9; border: 1px solid #E5DAC6; border-radius: 16px; padding: 30px; box-shadow: 0 4px 18px rgba(43,31,46,0.06); }
+    h1 { color: #4A1942; margin-top: 0; font-size: 1.65rem; }
+    h2 { color: #4A1942; font-size: 1.15rem; margin-top: 24px; border-bottom: 1px solid #EFE5D4; padding-bottom: 6px; }
+    ol, ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .box { background: #F5EFE3; border-left: 4px solid #4A1942; padding: 14px 16px; border-radius: 8px; margin: 16px 0; }
+    a.btn { display: inline-block; margin-top: 8px; padding: 11px 18px; background: #4A1942; color: #FFF; text-decoration: none; border-radius: 10px; font-weight: 600; }
+    a { color: #4A1942; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hesap ve Veri Silme</h1>
+    <p><strong>Alarm Pro: Ezan, Namaz, Kuran</strong> (<code>com.aydincobanoglu.alarmpro</code>) uygulamasında Google Hesabı ile oluşturduğunuz profili ve ilişkili tüm bulut verilerini kalıcı olarak silebilirsiniz.</p>
+
+    <h2>Yöntem 1: Uygulama İçinden Anında Silme (Önerilen)</h2>
+    <ol>
+      <li>Uygulamayı açın ve üst menüden <strong>Hesaplar</strong> bölümüne dokunun.</li>
+      <li>Silmek istediğiniz Google hesabının yanındaki menüden <strong>Bulut ve Cihaz Verilerini Kalıcı Sil</strong> seçeneğine dokunun.</li>
+      <li>Onay verdiğinizde hesabınız ve ilişkili verileriniz <strong>anında</strong> silinir.</li>
+    </ol>
+
+    <h2>Yöntem 2: Web / E-posta Üzerinden Silme Talebi</h2>
+    <p>Uygulamaya erişiminiz yoksa, kayıtlı Google hesabınızın e-posta adresinden aşağıdaki bağlantıya tıklayarak hesap silme talebi gönderebilirsiniz:</p>
+    <div class="box">
+      <strong>Alıcı:</strong> aydincobanogl@gmail.com<br>
+      <strong>Konu:</strong> Alarm Pro Hesap Silme Talebi<br>
+      <a class="btn" href="mailto:aydincobanogl@gmail.com?subject=Alarm%20Pro%20Hesap%20Silme%20Talebi&body=Merhaba%2C%0A%0AAlarm%20Pro%20uygulamas%C4%B1ndaki%20hesab%C4%B1m%C4%B1n%20ve%20bulut%20verilerimin%20kal%C4%B1c%C4%B1%20olarak%20silinmesini%20talep%20ediyorum.%0A%0AKay%C4%B1tl%C4%B1%20e-posta%20adresim%3A%20">E-posta ile Silme Talebi Gönder</a>
+    </div>
+
+    <h2>Silinen Veriler ve Süre</h2>
+    <ul>
+      <li><strong>Silinen veriler:</strong> Firebase Authentication kullanıcı kaydı, Cloud Firestore üzerindeki senkronizasyon verileri (kaldığım yer, favoriler, zikir/hedef kayıtları, ayarlar) ve cihazdaki yerel profil verileri.</li>
+      <li><strong>Saklanan veriler:</strong> Silme işlemi tamamlandıktan sonra hesabınıza ait hiçbir kişisel veri saklanmaz.</li>
+      <li><strong>İşlem süresi:</strong> Uygulama içinden yapılan silme işlemi anında gerçekleşir; e-posta ile iletilen talepler en geç <strong>7 gün</strong> içinde tamamlanır ve tarafınıza bilgi verilir.</li>
+    </ul>
+
+    <p><a href="privacy.html">Gizlilik Politikasına Dön</a></p>
+  </div>
+</body>
+</html>
